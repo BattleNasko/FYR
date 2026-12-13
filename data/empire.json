@@ -1,0 +1,48 @@
+{
+ "reviewed": "2026-12-13",
+ "milestones": [
+  {
+   "date": "2026-12-14",
+   "title": "Generation 2 heroes",
+   "source": "Empire 79",
+   "guide": "gen2",
+   "prepare": "Save gems and Lucky Chips. Check the new exchange before spending shards.",
+   "after": "Compare Hera, Jack and Mortis with your current team. Check each event’s opening time in game.",
+   "links": [
+    "hera",
+    "jack",
+    "mortis"
+   ]
+  }
+ ],
+ "announcements": [
+  {
+   "title": "War reminder",
+   "text": "City attacks can cause direct losses even with free beds. Check your target before joining.",
+   "guide": "combat",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Castle rotation",
+   "text": "An allied turret can still hit the Castle. Agree on turret control before taking the center.",
+   "guide": "castle",
+   "date": "2026-12-13"
+  }
+ ],
+ "watch": [
+  "roulette",
+  "castle",
+  "pets",
+  "svs",
+  "truegold",
+  "gen3"
+ ],
+ "featured": [
+  "gen2",
+  "formations",
+  "boosts",
+  "castle",
+  "swordland",
+  "bear"
+ ]
+}

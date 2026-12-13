@@ -1,0 +1,1319 @@
+[
+ {
+  "id": "roulette",
+  "category": "Events",
+  "title": "Hero Roulette",
+  "summary": "Choose your milestone before the first paid spin. Hera is the reported Generation 2 wheel hero. Confirm her portrait in your event.",
+  "keywords": "wheel spin chips hero gems Hera",
+  "sections": [
+   {
+    "heading": "Gem ceiling before free chips",
+    "body": [
+     [
+      [
+       "Spins",
+       "Gems",
+       "How to buy"
+      ],
+      [
+       "5",
+       "7,500",
+       "5 singles"
+      ],
+      [
+       "15",
+       "21,000",
+       "1 bundle + 5"
+      ],
+      [
+       "35",
+       "48,000",
+       "3 bundles + 5"
+      ],
+      [
+       "70",
+       "94,500",
+       "7 bundles"
+      ],
+      [
+       "120",
+       "162,000",
+       "12 bundles"
+      ]
+     ],
+     "Community prices are 1,500 for one and 13,500 for ten. Rewards between chests are random. Reaching a milestone does not guarantee a star."
+    ]
+   },
+   {
+    "heading": "Spend only to the target",
+    "body": [
+     "Claim free chips and inspect the counter. With 32 spins complete, three singles to 35 cost 4,500. A full bundle overshoots if you intend to stop there. Check whether Hall of Lords also credits spins. Collect chests before closing the event.",
+     "No troops are used. Free players can stop at the free attempt. If you spend occasionally, compare the cost per guaranteed shard at the chest against other offers."
+    ]
+   }
+  ],
+  "sources": [
+   "roulette",
+   "encyc21",
+   "gen2"
+  ],
+  "related": [
+   "hera",
+   "gen2",
+   "shards",
+   "gems"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "hall-heroes",
+  "category": "Events",
+  "title": "Hall of Heroes",
+  "summary": "Use the exchange screen to price Jack. The Hero Hall in town handles recruitment keys separately.",
+  "keywords": "marks of valour valor generation Jack",
+  "sections": [
+   {
+    "heading": "Read the exchange before buying",
+    "body": [
+     "Find the featured hero and tap the item. Check the Mark of Valor period, number of shards per exchange, remaining limit and your balance. Earlier marks may still buy earlier items. The patch notes do not promise conversion into new marks."
+    ]
+   },
+   {
+    "heading": "Price the full unlock",
+    "body": [
+     "Subtract the dedicated shards you hold from the recruit cost. Divide by the pack quantity and round up. Multiply that number by the displayed exchange cost. If the event cap is lower, keep your currency unless the terms say it expires.",
+     "No formation is involved in the exchange. No fixed free Jack unlock or single universal price is confirmed."
+    ]
+   }
+  ],
+  "sources": [
+   "patch",
+   "hall",
+   "hkey",
+   "ratio23"
+  ],
+  "related": [
+   "jack",
+   "shards",
+   "gen2"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "hero-rally",
+  "category": "Events",
+  "title": "Hero Rally and Mortis shards",
+  "summary": "Mortis appears in community lists of Hero Rally rewards. Check whether your current run offers her before committing resources.",
+  "keywords": "featured hero",
+  "sections": [
+   {
+    "heading": "How to judge the offer",
+    "body": [
+     "Open the event rewards and distinguish an individual task, a milestone chest, a random reward and a rank prize. Tap the portrait to verify the shard name and count. Only add guaranteed shards to your upgrade budget.",
+     "If the next chest costs more than your saved items, claim free tasks and carry on with Isabelle. The points table and access conditions for Empire 79 still need an in-game check."
+    ]
+   }
+  ],
+  "sources": [
+   "genJJ",
+   "hallM"
+  ],
+  "related": [
+   "mortis",
+   "hall-lords",
+   "gen2",
+   "shards"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "castle",
+  "category": "Events",
+  "title": "King’s Castle and turret control",
+  "summary": "If FYR holds the Castle and another alliance holds a turret, that turret can still hit FYR. A rotation agreement has no switch inside the game.",
+  "keywords": "kings castle king castle battle turret cannon tower rotation agreement diplomacy occupation reinforcement",
+  "sections": [
+   {
+    "heading": "Win condition and points",
+    "body": [
+     "The local Castle battle lasts up to four hours. Hold for two uninterrupted hours to win early. Otherwise the alliance with the most occupation time wins. Track both the running hold and accumulated time.",
+     "Personal points include enemy kills, casualties in the objective fights and occupation weighted by troop power. The winning alliance leader has ten hours to appoint the King before the default appointment."
+    ]
+   },
+   {
+    "heading": "Turrets during a rotation",
+    "body": [
+     "A turret controlled by the Castle holder does not fire on that holder. A different alliance’s turret can. Its firing interval shortens with sustained occupation. A friendly tag or a diplomatic pact does not shut it off.",
+     "Example. If three alliances agree that FYR takes the first Castle, settle the turret plan too. Agree who takes which objective, who stops when a threshold is reached and how a handover is called. An agreement is a player decision. Get the live call before contesting a partner."
+    ]
+   },
+   {
+    "heading": "Before the shield falls",
+    "body": [
+     [
+      "Two hours before Castle protection ends, the Alert Zone can force a random relocation. Stage outside it until the restriction lifts. Allow extra travel through the ruins.",
+      "Assign a captain, a primary defender, turret teams, a relief group and someone tracking occupation time. Confirm a return teleport and empty beds.",
+      "Prepare an attacking march and a separate reinforcement preset. Check march time before joining. Current release notes say Castle and tower rallies can depart on timer even against a full garrison."
+     ]
+    ]
+   },
+   {
+    "heading": "Take, hold and rotate",
+    "body": [
+     "For the hit, try 50 / 20 / 30 and a developed attack lead with Jack, using Rita or Hyeri as joiners. For a hold, test 60 / 20 / 20 with Hera, Isabelle or Mortis, and Porter. Choose Bane first when asked for mitigation. Ratios are starting points.",
+     "Castle casualties use the infirmary until full. Recheck beds after turret hits and rallies. Ask for relief before recalling the defense anchor. Check turret reports separately. No free healing allowance is assumed. Avoid unrelated city attacks which can cause direct deaths."
+    ]
+   }
+  ],
+  "sources": [
+   "help43",
+   "help45",
+   "help5",
+   "help7",
+   "ratio2",
+   "patch"
+  ],
+  "related": [
+   "defense",
+   "formations",
+   "infirmary",
+   "teleport",
+   "svs"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "svs",
+  "category": "Events",
+  "title": "SvS • Empire of Power",
+  "summary": "Save optional upgrades for a confirmed preparation scorecard. Empire 79 has no SvS date on record here.",
+  "keywords": "SvS EvE KvK cross server empire vs empire preparation",
+  "sections": [
+   {
+    "heading": "Prepare in advance",
+    "body": [
+     "The official FAQ describes a preparation window of five days and ten hours. A community example groups construction, hero development, basic skills and combat training across stages. Read the actual scoring table before unlocking your reserves.",
+     "Keep general and specialist speedups, chips, hero shards, hammers, widgets, troop promotions and any listed pet materials. Keep ordinary queues moving. Do not stop all progress while waiting for an unscheduled event."
+    ]
+   },
+   {
+    "heading": "Battle windows",
+    "body": [
+     [
+      [
+       "Window",
+       "FYR priority"
+      ],
+      [
+       "First 2 hours",
+       "Cross-empire movement, shield checks and scouting assignments"
+      ],
+      [
+       "Middle 4 hours",
+       "King’s Castle, relief teams and occupation clock"
+      ],
+      [
+       "Last 4 hours",
+       "Watch for roaming attacks and coordinate returns"
+      ]
+     ],
+     "The Castle objective uses a two-hour continuous hold or longest occupation in its window. Follow the event’s own timer. Winning preparation alone does not award occupation. Check opponent eligibility because the official FAQ warns about a level difference above three."
+    ]
+   },
+   {
+    "heading": "Recovery and the free-player role",
+    "body": [
+     "Send a useful joining skill, fill called shortages and help with recovery. Save an escape and a return teleport. Keep city shields and independent gathering marches under review. Treat fights as real losses.",
+     "The developer breaks a displayed 90% revival into 30% from the system, 50% from ally help and 10% via gems. Check eligible losses, request help and return it before the deadline. The full percentage is not automatic."
+    ]
+   }
+  ],
+  "sources": [
+   "help54",
+   "help546",
+   "help549",
+   "help5414",
+   "encyc27",
+   "help5"
+  ],
+  "related": [
+   "castle",
+   "gear",
+   "resources",
+   "formations",
+   "defense"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "swordland",
+  "category": "Events",
+  "title": "Swordland Showdown",
+  "summary": "Hold buildings for alliance points. A long chase for personal kills can leave a scoring objective empty.",
+  "keywords": "Swordland showdown speedups relic points fight battle buildings",
+  "sections": [
+   {
+    "heading": "Register and enter",
+    "body": [
+     "The official schedule requires a top-20 alliance before voting. Voting, registration and matchmaking each take two days. Officers choose the final time and register up to 30 combatants and 10 substitutes. Stay in the alliance through registration.",
+     "Before entry bring home gatherers, garrisons and attacking marches. Heal city troops and check for a burning Guard Station. Enlistment Office reserves alone are allowed. Confirm your legion and role."
+    ]
+   },
+   {
+    "heading": "Score through map control",
+    "body": [
+     [
+      [
+       "Objective",
+       "First control",
+       "Alliance points per minute"
+      ],
+      [
+       "Swordshrine",
+       "9,000",
+       "1,800"
+      ],
+      [
+       "Each Sanctum",
+       "6,000",
+       "1,200"
+      ]
+     ],
+     "Community transcriptions of the rules show why two held Sanctums can outscore a single contested shrine. Check your match values. Assign one group to hold, one to move, and a small team to collect Baggage Trains after buildings flip. Either side can take them.",
+     "A small account can fill an attack with Rita or Hyeri, reinforce with Bane or Flint, or collect from Undercellars. Call incoming marches early and arrange a replacement before moving."
+    ]
+   },
+   {
+    "heading": "Healing and movement",
+    "body": [
+     "Battles last one hour. Battlefield losses do not change your home troop stock. Check the battlefield inventory for free healing and march speedups before touching normal items. FYR players have reported these supplies. A fixed allowance is unverified.",
+     "The developer lists a 12-minute delay to return after leaving. This is a re-entry timer. Before exiting, compare the remaining battle time with the value of the position you would leave. Royal Stables can reduce the free teleport cooldown according to community rules."
+    ]
+   }
+  ],
+  "sources": [
+   "help463",
+   "help46",
+   "help4611",
+   "sland",
+   "help467",
+   "roster43",
+   "roster46"
+  ],
+  "related": [
+   "formations",
+   "rallies",
+   "defense"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "bear",
+  "category": "Events",
+  "title": "Bear Trap • Bear Hunt",
+  "summary": "Split your best damage joiners across different marches. A first-slot Rita on one and Hyeri on another gives both rallies a useful skill candidate.",
+  "keywords": "Bear Trap Bear Hunt damage rally leader participant",
+  "sections": [
+   {
+    "heading": "Before the hunt",
+    "body": [
+     "Check the alliance trap time. Donate Hunting Arrows when building the trap. Return gathering squads, free the heroes, and star reliable nearby captains. Participation starts a personal 46-hour cooldown from the end of the hunt. Switching alliances does not bypass it.",
+     "Community guides describe a 30-minute damage window with no stamina charge and no counterattack from the bear. Track personal damage rewards, including Forgehammers. There is no healing plan required for the bear itself."
+    ]
+   },
+   {
+    "heading": "Send the right primary",
+    "body": [
+     [
+      [
+       "March",
+       "First hero",
+       "Reason"
+      ],
+      [
+       "Join 1",
+       "Rita or Sebastian",
+       "Reliable Lethality"
+      ],
+      [
+       "Join 2",
+       "Hyeri",
+       "Reliable Lethality"
+      ],
+      [
+       "Join 3",
+       "Miko",
+       "Reliable Attack"
+      ],
+      [
+       "Reserve",
+       "Mortis",
+       "Smaller steady Attack component"
+      ],
+      [
+       "Lead",
+       "Sebastian or Hera + Isabelle + Jack",
+       "Full Expedition kits, compare gear"
+      ]
+     ],
+     "Bane protects troops. Porter’s Lethality is in slot three. Neither is the first choice to join for damage. Jack’s variable first skill is less predictable than Rita’s. Hera’s first skill received a fix, so avoid treating old tests as final."
+    ]
+   },
+   {
+    "heading": "Try a ratio and compare",
+    "body": [
+     "Start with 10 / 30 / 60 in Gen 1 or 10 / 20 / 70 in Gen 2. Try 10 / 10 / 80 if you have enough Archers. Compare several hits at the same troop count and with the same captain. These are community trials, not game rules.",
+     "Fill a close rally that will reach the target in time. Keep a strong joiner out of an unneeded second slot. Watch return travel near the end. Prefer another free hit over buying march time just to compete for rank."
+    ]
+   }
+  ],
+  "sources": [
+   "help30",
+   "help5",
+   "ratio210",
+   "hbear",
+   "encyc8",
+   "bearG",
+   "ratio237",
+   "patch",
+   "roster46",
+   "roster49"
+  ],
+  "related": [
+   "formations",
+   "rallies",
+   "rita",
+   "hyeri",
+   "miko",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "vikings",
+  "category": "Events",
+  "title": "Viking Vengeance",
+  "summary": "Defend towns and the alliance HQ against waves. Coordinate reinforcements before the first wave.",
+  "keywords": "vikings HQ rein",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Join an alliance and reach TC7. The alliance sets the start. Recall gatherers, agree who covers which member and reserve a march for HQ."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Community guides report 20 waves, with HQ on 10 and 20. Compare the live wave banner. Bane or Flint first can support another defender. Score through defense and helping teammates. After two failed defenses your city stops receiving attacks. Check your report and help elsewhere. Do not assume a special recovery allowance."
+    ]
+   }
+  ],
+  "sources": [
+   "help34",
+   "encyc10",
+   "roster43",
+   "roster44"
+  ],
+  "related": [
+   "defense",
+   "formations",
+   "infirmary"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "championship",
+  "category": "Events",
+  "title": "Alliance Championship",
+  "summary": "Your registered Squad Power can look smaller than your profile because it uses a separate calculation.",
+  "keywords": "lanes matchmaking",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Reach TC10, join an alliance and register alongside at least nine teammates. Equip your intended team before saving. Tell officers which lane you can cover if lane assignments are shown."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "The official formula uses Hero Power and troop level. The exact coefficients are unpublished. Compare the preview after changing only one hero or troop tier, then confirm the registration. Do not spend speedups solely to match another member’s profile number."
+    ]
+   }
+  ],
+  "sources": [
+   "help38",
+   "help41",
+   "encyc9"
+  ],
+  "related": [
+   "gear",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "eternity",
+  "category": "Events",
+  "title": "Eternity’s Reach",
+  "summary": "This solo battlefield uses its own gathering rules. Save ordinary gathering boosts for the world map.",
+  "keywords": "Eternity Reach veins gathering",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "At TC16 or above, choose one slot. Registration opens ten minutes before a slot. Bring deployed squads and scouts back first. Ordinary gathering, position and march-speed bonuses do not carry in."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Occupy veins and compare the next vein’s value with the travel and contest time. The event provides unlimited soldiers and leaves your outside troops alone. Defeated heroes have a cooldown. Wait for free teleport recovery or check the escalating Advanced cost before moving."
+    ]
+   }
+  ],
+  "sources": [
+   "help77",
+   "help7710",
+   "help773",
+   "help80"
+  ],
+  "related": [
+   "teleport",
+   "gathering"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "hall-lords",
+  "category": "Events",
+  "title": "Hall of Lords",
+  "summary": "A multi-stage competition that changes its scoring focus. Plan a personal chest goal and check each day’s list.",
+  "keywords": "Hall of Governors HoL",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Save construction and research minutes, hero resources, training opportunities and stamina refills. Keep building and researching normally. A past stage order is not a forecast for the next run."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Read today’s points for each activity. Compare a troop promotion with fresh training and check whether Roulette scores on the hero day. Claim daily milestones. A featured hero in rank rewards is only useful if your rank can realistically reach it."
+    ]
+   }
+  ],
+  "sources": [
+   "encyc17",
+   "roulette"
+  ],
+  "related": [
+   "hero-rally",
+   "roulette",
+   "resources"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "all-out",
+  "category": "Events",
+  "title": "All-Out • Kill Event",
+  "summary": "Kills and severe injuries can score. World-map battles carry real loss risk. Check Empire 79’s current target rules in alliance mail.",
+  "keywords": "KE PVP kill event all out",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Heal, check the end of your shield, recall vulnerable tile marches, and keep an exit teleport. Agree on permitted targets and no-attack partners. Choose a safe personal milestone."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Read target eligibility. Use a called rally instead of a blind city hit. Check points, dead troops and free beds after each report. A scout or attack against another player can end a shield and block reactivation for 30 minutes."
+    ]
+   }
+  ],
+  "sources": [
+   "ke",
+   "help5",
+   "help7",
+   "shields"
+  ],
+  "related": [
+   "combat",
+   "overnight",
+   "defense"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "mobilization",
+  "category": "Events",
+  "title": "Alliance Mobilization",
+  "summary": "Choose missions that count progress you were already planning.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "TC10 and an alliance with at least 15 members are required. The developer lists nine default mission acceptances. Check each timer and quantity before accepting."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Take the mission before spending its resources. Compare points per hour and your actual queue lengths. Complete and claim the mission, then pick the next one. Avoid gem-funded attempts for a chest you cannot reach."
+    ]
+   }
+  ],
+  "sources": [
+   "help18"
+  ],
+  "related": [
+   "f2p",
+   "resources"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "sanctuary",
+  "category": "Events",
+  "title": "Sanctuary and Fortress battles",
+  "summary": "Alliances contest structures for occupation and season progress. Check the current phase before marching.",
+  "keywords": "sanctuary battle fortress",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Registration requires at least 20 alliance members. Have officers verify the available Sanctuary and Fortress slots. Check troop availability and select a captain and relief team."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Join the assigned rebel fight if seeking participation credit. Confirm when protection starts and whether the building is contested. Occupation and initial participation rewards are separate. Treat PvP as a risk until the objective rules establish otherwise."
+    ]
+   }
+  ],
+  "sources": [
+   "help14",
+   "help5",
+   "ratio2"
+  ],
+  "related": [
+   "rallies",
+   "defense",
+   "combat"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "outpost",
+  "category": "Events",
+  "title": "Outpost Battle",
+  "summary": "A nearby captured Outpost can improve research, training, gathering or combat for the alliance.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check adjacency to existing territory and choose the bonus that benefits the most members. Agree on a rally time and designate a defender to stay."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Use the attack formation to take the objective and switch to defense for a hold. Check the protection timer. The FAQ lists three days once protection starts. Recheck the active bonus before starting training when the post becomes available again."
+    ]
+   }
+  ],
+  "sources": [
+   "help26",
+   "help54"
+  ],
+  "related": [
+   "alliance",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "cesares",
+  "category": "Events",
+  "title": "Cesares Fury",
+  "summary": "Pick a difficulty you can finish. Individual victories help unlock alliance Elite targets.",
+  "keywords": "Caesars fury",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check the toughest stage you cleared previously. The selected difficulty is locked for the event. Reserve stamina and agree on a window for Elite summons."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Try solo clears where reasonable. Ask for help at difficult stages and join the officer’s summons. Ownership, calling and joining can pay different rewards. Avoid leaving the alliance after choosing difficulty because eligibility can be lost."
+    ]
+   }
+  ],
+  "sources": [
+   "help50",
+   "encyc26"
+  ],
+  "related": [
+   "rallies",
+   "f2p"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "desert",
+  "category": "Events",
+  "title": "Desert Trial",
+  "summary": "Hunt beasts for Clawshards, reveal a Dreadwolf and call an alliance rally for Thora progress.",
+  "keywords": "dreadwolf",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Use recovering stamina on eligible hunts. Ask who can join before revealing a target. Check the reward counter if using Auto-Join."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Calling and joining have different rewards. The caller can earn Thora shards. Use a spare queue to join others while preserving a gathering trip. Check your daily claim cap."
+    ]
+   }
+  ],
+  "sources": [
+   "encyc28",
+   "f2p",
+   "roster47"
+  ],
+  "related": [
+   "thora",
+   "rallies"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "arena",
+  "category": "Events",
+  "title": "Arena and Conquest",
+  "summary": "These hero battles use the Conquest part of the hero card. Do not carry Expedition joiner rules into your lineup.",
+  "keywords": "pve exploration rebel suppression conquest",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "In a five-hero formation, test Bane and Flint in front with Cyprus, Hyeri and Miko behind. In a developed mixed team try Hera and Bane in front with Mortis, Jack and Hyeri behind. These are FYR trial teams."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Watch the first defeat. If the front line collapses, compare Bane’s protection with Hera’s self-heal. If a target survives too long, compare Cyprus for one target with Jack for group control. Use free Arena attempts and collect rewards. Troop ratios do not apply."
+    ]
+   }
+  ],
+  "sources": [
+   "encyc15",
+   "roster43",
+   "roster44",
+   "roster45",
+   "roster49",
+   "roster55",
+   "roster56",
+   "roster57"
+  ],
+  "related": [
+   "formations",
+   "hera",
+   "mortis",
+   "jack"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "trial",
+  "category": "Events",
+  "title": "Realm Trial",
+  "summary": "Each zone tests different account upgrades. Community guides report loaned T10 troops in the first five zones and no permanent losses in the trials.",
+  "keywords": "Mystic Trial",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Open the active zone and read the permitted bonuses. Check daily attempts and missions. Set a baseline and compare only one change per retry."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Use Expedition skills in Coliseum and Radiant Spire. For other zones compare the included system. Save scarce materials if a tiny upgrade will not reach another chest."
+    ]
+   }
+  ],
+  "sources": [
+   "encyc19",
+   "encyc198",
+   "evtM"
+  ],
+  "related": [
+   "coliseum",
+   "forest",
+   "cave",
+   "nexus",
+   "molten",
+   "spire"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "coliseum",
+  "category": "Events",
+  "title": "Coliseum",
+  "summary": "Realm Trial zone focused on heroes and Hero Gear.",
+  "keywords": "colosseum",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Equip the three heroes you intend to use. Check their Expedition skill levels."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Try Bane / Isabelle / Porter, then Hera / Isabelle / Jack. Keep troops constant and see whether the first change improves survival or damage. Community rules report no permanent losses in Realm Trial."
+    ]
+   }
+  ],
+  "sources": [
+   "evtM",
+   "encyc19",
+   "encyc198"
+  ],
+  "related": [
+   "trial",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "forest",
+  "category": "Events",
+  "title": "Forest of Life",
+  "summary": "Realm Trial zone focused on pets.",
+  "keywords": "pet event",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Inspect which pet stats are included. Keep a note of your score before a planned pet upgrade."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Compare results after the upgrade. Avoid spending refinement marks on the wrong pet just for an extra attempt. Community rules report no permanent losses in Realm Trial."
+    ]
+   }
+  ],
+  "sources": [
+   "evtM",
+   "encyc19",
+   "encyc198"
+  ],
+  "related": [
+   "trial",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "cave",
+  "category": "Events",
+  "title": "Crystal Cave",
+  "summary": "Realm Trial zone focused on Lord Charms.",
+  "keywords": "charms",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check your weakest troop class and whether its Lord Gear has been enhanced."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "See whether the next Health or Lethality change affects the struggling troop type. Save materials for a second scoring event where possible. Community rules report no permanent losses in Realm Trial."
+    ]
+   }
+  ],
+  "sources": [
+   "evtM",
+   "encyc19",
+   "encyc198"
+  ],
+  "related": [
+   "trial",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "nexus",
+  "category": "Events",
+  "title": "Knowledge Nexus",
+  "summary": "Realm Trial zone focused on research.",
+  "keywords": "academy tech",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Read the permitted battle technology and note the first troop line to fail."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Try a different troop balance before rushing research. If Infantry collapse, check your completed Health and Defense research. Community rules report no permanent losses in Realm Trial."
+    ]
+   }
+  ],
+  "sources": [
+   "evtM",
+   "encyc19",
+   "encyc198"
+  ],
+  "related": [
+   "trial",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "molten",
+  "category": "Events",
+  "title": "Molten Fort",
+  "summary": "Realm Trial zone focused on Lord Gear.",
+  "keywords": "molten fortress",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Compare your weakest equipped piece and the next set threshold."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Prioritize the equipment bonus that helps the struggling class. Check the active stats before using any materials. Hero Gear is a different upgrade system. Community rules report no permanent losses in Realm Trial."
+    ]
+   }
+  ],
+  "sources": [
+   "evtM",
+   "encyc19",
+   "encyc198"
+  ],
+  "related": [
+   "trial",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "spire",
+  "category": "Events",
+  "title": "Radiant Spire",
+  "summary": "Realm Trial zone focused on your own troops and the full march.",
+  "keywords": "radiant spires",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check your top tiers and saved Expedition trio. Review how many troops are available."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Test the same formation you actually lead. Compare the report with a version using more Infantry. Avoid extrapolating a loaned-troop result to your own roster. Community rules report no permanent losses in Realm Trial."
+    ]
+   }
+  ],
+  "sources": [
+   "evtM",
+   "encyc19",
+   "encyc198"
+  ],
+  "related": [
+   "trial",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "fishing",
+  "category": "Events",
+  "title": "Fishing Tournament",
+  "summary": "Guide the hook down past obstacles and collect fish on the return for event rewards.",
+  "keywords": "fisherman fishing",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check available bait before it caps. Improve line depth to reach deeper fish, hook for a larger haul and sinker for a deeper start."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Avoid early contact because repeated touches force the hook back up. Save a clear descent for the target depth. Check the token shop before season end because unused tokens can convert to resources. No troop formation is used."
+    ]
+   }
+  ],
+  "sources": [
+   "help83",
+   "encyc18"
+  ],
+  "related": [
+   "f2p"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "forsaken",
+  "category": "Events",
+  "title": "Forsaken Temple",
+  "summary": "A dice board where the landing tile determines whether a chest opens.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check the nearest chest and count its distance. Read the effects of any special movement items before using a roll."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Passing a chest does not open it. Aim for exact landings. Dice and Adventure Coins turn into resources after the event, so spend them on useful opportunities first."
+    ]
+   }
+  ],
+  "sources": [
+   "help91",
+   "encyc20"
+  ],
+  "related": [
+   "f2p"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "steel",
+  "category": "Events",
+  "title": "Steel Edge",
+  "summary": "Community event tables pair Hero Gear spending with gathering. Check the title in your client before applying this guide.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Keep widgets, Forgehammers and gear XP ready. Send a small gathering trip to check credit."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Secure free gathering milestones before using permanent materials. Upgrade a piece on your main march and verify the counter before a batch. We have no confirmation that a similarly named event uses these points."
+    ]
+   }
+  ],
+  "sources": [
+   "encyc23"
+  ],
+  "related": [
+   "gathering",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "burst",
+  "category": "Events",
+  "title": "Burst of Life",
+  "summary": "An early Total Power milestone event. Check which thresholds are still within your starting window.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Prepare legitimate power upgrades through prerequisites, ongoing research and troop training. Check the next personal threshold."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Claim available rewards. Compare the time left to your natural queue finishes before adding speedups. Keep enough resources to start the next Town Center."
+    ]
+   }
+  ],
+  "sources": [
+   "encyc22",
+   "tc233"
+  ],
+  "related": [
+   "start",
+   "f2p"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "monument",
+  "category": "Events",
+  "title": "Monument milestones",
+  "summary": "The Monument records shared empire progress and gates map features. It is the first place to check before trusting an estimated date.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Read the next objective, completion counter and any waiting period. Check whether it counts players, buildings or alliance actions."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Reported unlocks include the Plains, Fortresses, Bear Hunt and King’s Castle. Share a cropped milestone with officers when a gate changes. Use the actual opening countdown from your empire."
+    ]
+   }
+  ],
+  "sources": [
+   "encyc25",
+   "help9"
+  ],
+  "related": [
+   "castle",
+   "truegold",
+   "bear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "brawl",
+  "category": "Events",
+  "title": "Alliance Brawl",
+  "summary": "Membership at matchmaking matters for alliance points and leaderboard eligibility.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Stay with the participating alliance before matchmaking. Confirm the missions eligible for your own daily chest."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Daily chest personal points can survive a move, but joining mid-event does not guarantee alliance scoring. Check both counters before using more materials."
+    ]
+   }
+  ],
+  "sources": [
+   "help115"
+  ],
+  "related": [
+   "alliance",
+   "f2p"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "bounty",
+  "category": "Events",
+  "title": "Buccaneer Bounty",
+  "summary": "Separate Harbor Drill tasks from the Bounty itself and the Emporium of Enigma.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check the task tab and open the exchange before committing keys. Pick a reward you can actually finish."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "The official FAQ distinguishes reusable Corsair Keys from reclaimed Pearls of Enigma. Spend useful pearls before closing and recheck the current edition’s expiry line."
+    ]
+   }
+  ],
+  "sources": [
+   "help59",
+   "help61"
+  ],
+  "related": [
+   "f2p"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "sovereign",
+  "category": "Events",
+  "title": "Call of the Sovereign",
+  "summary": "The developer describes a three-day event with daily mission resets.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Inspect the day’s missions before starting a long timer. Plan today’s goals separately from later days."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Claim completed rewards before reset. If a mission needs too many speedups, compare the cost with the next chest and keep tomorrow’s budget intact."
+    ]
+   }
+  ],
+  "sources": [
+   "help63",
+   "help64"
+  ],
+  "related": [
+   "resources"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "mystic",
+  "category": "Events",
+  "title": "Mystic Divination",
+  "summary": "Consecutive multipliers add together under the official rule.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check the base reward and the active multiplier before choosing your next draw. Use free chances first."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "A 2× and 4× sequence yields 6× the base. For a base of five items that means 30. Check the displayed total before spending gems."
+    ]
+   }
+  ],
+  "sources": [
+   "help66"
+  ],
+  "related": [
+   "resources"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "fair",
+  "category": "Events",
+  "title": "Champagne Fair",
+  "summary": "The shard exchange has a strict eligibility rule. Keep useful hero progression ahead of the exchange.",
+  "keywords": "",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Open the exchange and check for surplus shards of a maxed hero. Building a new hero solely to exchange the leftovers wastes resources."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "Price the item you want in Trading Vouchers. The official FAQ says they carry forward, so keep them if this round offers little value."
+    ]
+   }
+  ],
+  "sources": [
+   "help69",
+   "help70"
+  ],
+  "related": [
+   "shards"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "halloween",
+  "category": "Events",
+  "title": "Halloween Party",
+  "summary": "Plan Witch House visits with allies. Event availability is seasonal.",
+  "keywords": "seasonal",
+  "sections": [
+   {
+    "heading": "Before you start",
+    "body": [
+     "Check the house type before sharing. Only higher-level houses are eligible. Save Halloween Candy for Jack-O’-Lanterns."
+    ]
+   },
+   {
+    "heading": "During the event",
+    "body": [
+     "The FAQ lists ten visits for Veteran houses and five for Candy houses. Apprentice houses cannot be shared. If a shared link is full, ask for a different house."
+    ]
+   }
+  ],
+  "sources": [
+   "help119"
+  ],
+  "related": [
+   "alliance"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ }
+]

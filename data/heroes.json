@@ -1,0 +1,1527 @@
+[
+ {
+  "id": "rogers",
+  "category": "Heroes",
+  "title": "Rogers",
+  "summary": "Send with a wood march. Keep his gathering skill growing with blue books even after recruiting new fighters.",
+  "keywords": "Gathering Boosts Rare · Blue Infantry Gen 1 Wood specialist",
+  "sections": [
+   {
+    "heading": "Where to get Rogers",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Woodland Inheritor",
+       "Sawmill output"
+      ],
+      [
+       "Master Woodcutter",
+       "Wood gathering speed"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Investment for gathering",
+    "body": [
+     "Both listed bonuses follow 5 / 10 / 15 / 20 / 25% at skill levels 1–5. Town output is a city effect. Send the hero with a matching gathering squad for the field benefit."
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Axe Whirl • Razor Sharp",
+     "Spinning area damage and a stronger follow-up."
+    ]
+   }
+  ],
+  "sources": [
+   "roster39",
+   "hlevels122",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "gathering"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Wood specialist",
+   "generation": 1,
+   "rarity": "Rare · Blue",
+   "troop": "Infantry",
+   "roles": [
+    "Gathering",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "ogg",
+  "category": "Heroes",
+  "title": "Ogg",
+  "summary": "Use on the iron march while you save for a camp or Embassy. Separate him from Rogers so each tile gets its own specialist.",
+  "keywords": "Gathering Boosts Rare · Blue Infantry Gen 1 Iron specialist",
+  "sections": [
+   {
+    "heading": "Where to get Ogg",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Burnished Iron",
+       "Town iron production"
+      ],
+      [
+       "Craftsmanship",
+       "Iron mining speed"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Investment for gathering",
+    "body": [
+     "Both listed bonuses follow 5 / 10 / 15 / 20 / 25% at skill levels 1–5. Town output is a city effect. Send the hero with a matching gathering squad for the field benefit."
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Hammer Burn • Armor Enhancement",
+     "A frontal hit and personal damage reduction."
+    ]
+   }
+  ],
+  "sources": [
+   "roster40",
+   "hlevels121",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "gathering"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Iron specialist",
+   "generation": 1,
+   "rarity": "Rare · Blue",
+   "troop": "Infantry",
+   "roles": [
+    "Gathering",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "herm",
+  "category": "Heroes",
+  "title": "Herm",
+  "summary": "Use on stone. Check load before leaving him on a rich tile overnight. Extra carrying capacity only helps until the march can clear the tile.",
+  "keywords": "Gathering Boosts Rare · Blue Lancer Gen 1 Stone specialist",
+  "sections": [
+   {
+    "heading": "Where to get Herm",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Demolitions Expert",
+       "Quarry output"
+      ],
+      [
+       "Stone Mining",
+       "Stone mining speed"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Investment for gathering",
+    "body": [
+     "Both listed bonuses follow 5 / 10 / 15 / 20 / 25% at skill levels 1–5. Town output is a city effect. Send the hero with a matching gathering squad for the field benefit."
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Shrapnel Load • Detonate",
+     "Area damage with a possible stun."
+    ]
+   }
+  ],
+  "sources": [
+   "roster41",
+   "hlevels120",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "gathering"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Stone specialist",
+   "generation": 1,
+   "rarity": "Rare · Blue",
+   "troop": "Lancer",
+   "roles": [
+    "Gathering",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "sylvie",
+  "category": "Heroes",
+  "title": "Sylvie",
+  "summary": "Put her on bread. Some English descriptions say resources in general, but the level table specifies bread. Use a matching specialist elsewhere.",
+  "keywords": "Gathering Boosts Rare · Blue Archer Gen 1 Bread specialist",
+  "sections": [
+   {
+    "heading": "Where to get Sylvie",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Green Thumb",
+       "Mill output"
+      ],
+      [
+       "Forager's Luck",
+       "Bread gathering speed"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Investment for gathering",
+    "body": [
+     "Both listed bonuses follow 5 / 10 / 15 / 20 / 25% at skill levels 1–5. Town output is a city effect. Send the hero with a matching gathering squad for the field benefit."
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Rain of Arrows • Target Lock",
+     "Area damage and stronger damage to the chosen target."
+    ]
+   }
+  ],
+  "sources": [
+   "roster42",
+   "hlevels123",
+   "syn",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "gathering"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Bread specialist",
+   "generation": 1,
+   "rarity": "Rare · Blue",
+   "troop": "Archer",
+   "roles": [
+    "Gathering",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "bane",
+  "category": "Heroes",
+  "title": "Bane",
+  "summary": "Lead a reinforcing march with Bane for dependable mitigation. When he is your primary defender, both skills matter. Keep him for joining even if Hera takes his wall slot.",
+  "keywords": "Defense Combat Epic · Purple Infantry Gen 1 First pick for reinforcements",
+  "sections": [
+   {
+    "heading": "Where to get Bane",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Defenders' Edge",
+       "Up to 20% less incoming squad damage"
+      ],
+      [
+       "Weaken",
+       "Cuts opposing Attack by up to 20%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Shielded Strike • Joint Defense • Shield Block",
+     "A knockback, extra hero Defense and personal damage reduction."
+    ]
+   }
+  ],
+  "sources": [
+   "roster43",
+   "guideR",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "First pick for reinforcements",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Infantry",
+   "roles": [
+    "Defense",
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "flint",
+  "category": "Heroes",
+  "title": "Flint",
+  "summary": "Use first for a Health contribution when requested. A joining march cannot rely on his second skill for Bear damage. Keep a developed Flint available when Bane is already out.",
+  "keywords": "Defense Epic · Purple Lancer Gen 1 Health for the garrison",
+  "sections": [
+   {
+    "heading": "Where to get Flint",
+    "body": [
+     "Farmable through free rewards. Check the current source on the hero card."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Super Nutrients",
+       "Up to 25% squad Health"
+      ],
+      [
+       "Trash Talk",
+       "Up to 25% squad Attack"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "BBQ Feast • Culinary Chaos • Emergency Snack",
+     "Heals the team, briefly improves Attack and sustains himself."
+    ]
+   }
+  ],
+  "sources": [
+   "roster44",
+   "hlist",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Health for the garrison",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Lancer",
+   "roles": [
+    "Defense"
+   ]
+  }
+ },
+ {
+  "id": "cyprus",
+  "category": "Heroes",
+  "title": "Cyprus",
+  "summary": "Use behind a sturdy front in early hero battles. For reinforcement he offers mitigation. Prefer Hyeri for offensive joining because Precision Shot sits second.",
+  "keywords": "Combat Defense Epic · Purple Archer Gen 1 Early damage and defensive support",
+  "sections": [
+   {
+    "heading": "Where to get Cyprus",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Sixth Sense",
+       "Up to 20% less damage taken"
+      ],
+      [
+       "Precision Shot",
+       "50% chance of 50% extra damage at maximum"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Headshot • Quick Shot • Natural Selection",
+     "Strong single-target hit with faster attacks and damage scaling."
+    ]
+   }
+  ],
+  "sources": [
+   "roster45",
+   "hlist",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Early damage and defensive support",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Archer",
+   "roles": [
+    "Combat",
+    "Defense"
+   ]
+  }
+ },
+ {
+  "id": "rita",
+  "category": "Heroes",
+  "title": "Rita",
+  "summary": "Put Rita first for Bear or a damage rally. Prioritize Stand of Arms. She remains useful after Mortis arrives because the two contribute different first skills.",
+  "keywords": "Combat Epic · Purple Lancer Gen 1 Rally damage on a free budget",
+  "sections": [
+   {
+    "heading": "Where to get Rita",
+    "body": [
+     "Free progression rewards. Check the shard finder before spending."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Stand of Arms",
+       "Up to 25% squad Lethality"
+      ],
+      [
+       "Shield Wall",
+       "Up to 20% less incoming damage"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Burst Fire • Defense Upgrade • Weapon Upgrade",
+     "Repeated frontal hits with personal Defense and Attack bonuses."
+    ]
+   }
+  ],
+  "sources": [
+   "roster46",
+   "hbear",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Rally damage on a free budget",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Lancer",
+   "roles": [
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "thora",
+  "category": "Heroes",
+  "title": "Thora",
+  "summary": "Select Thora for an eligible hunt and compare the stamina charge before dispatch. Her travel bonus is specific to hunting. Use a different first hero for player rallies.",
+  "keywords": "Boosts Combat Epic · Purple Archer Gen 1 Lower stamina costs",
+  "sections": [
+   {
+    "heading": "Where to get Thora",
+    "body": [
+     "Call Dreadwolf rallies in Desert Trial."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Iron Constitution",
+       "Stamina cost reduction of 10 / 12 / 15 / 18 / 20%"
+      ],
+      [
+       "Quick Paced",
+       "Beast and Terror march speed, including rallies, +20 / 40 / 60 / 80 / 100%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Incendiary Arrows • Sharpshooter • Deadly Strike",
+     "Splash damage and critical hits."
+    ]
+   }
+  ],
+  "sources": [
+   "roster47",
+   "hlevels119",
+   "encyc28",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Lower stamina costs",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Archer",
+   "roles": [
+    "Boosts",
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "miko",
+  "category": "Heroes",
+  "title": "Miko",
+  "summary": "Lead a spare Bear joining march with Miko. Improve Exorcism for war recovery and check the healing timer before a large batch.",
+  "keywords": "Combat Boosts Epic · Purple Archer Gen 1 Healing and Attack",
+  "sections": [
+   {
+    "heading": "Where to get Miko",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Tri-Phalanx",
+       "Squad Attack up to 25%"
+      ],
+      [
+       "Exorcism",
+       "Infirmary healing speed +10 / 20 / 30 / 40 / 50%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Sakura Blossom • Fire Sigil • Divine Melody",
+     "A short Attack and attack speed boost, damage and an attack speed ramp."
+    ]
+   }
+  ],
+  "sources": [
+   "roster48",
+   "hlevels117",
+   "hbear",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Healing and Attack",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Archer",
+   "roles": [
+    "Combat",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "hyeri",
+  "category": "Heroes",
+  "title": "Hyeri",
+  "summary": "Use first for Bear and attack rallies. Level Well-Traveled before long research, and On Guard when your alliance needs another damage joiner.",
+  "keywords": "Combat Boosts Epic · Purple Archer Gen 1 Research and Lethality",
+  "sections": [
+   {
+    "heading": "Where to get Hyeri",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "On Guard",
+       "Squad Lethality +5 / 10 / 15 / 20 / 25%"
+      ],
+      [
+       "Well-Traveled",
+       "Research speed +3 / 6 / 9 / 12 / 15%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Petalbloom • Falling Swallow • Twin Fangs",
+     "Three waves of damage, an attack speed slow and extra Attack."
+    ]
+   }
+  ],
+  "sources": [
+   "roster49",
+   "hlevels",
+   "hbear",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Research and Lethality",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Archer",
+   "roles": [
+    "Combat",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "azad",
+  "category": "Heroes",
+  "title": "Azad",
+  "summary": "Use as a mitigation alternative for reinforcements. Test his travel time on a solo hunt. Avoid using Pathfinder to budget a group rally or a resource trip.",
+  "keywords": "Defense Boosts Epic · Purple Lancer Gen 1 Damage control and solo hunts",
+  "sections": [
+   {
+    "heading": "Where to get Azad",
+    "body": [
+     "Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Desert Eclipse",
+       "Reduces enemy damage dealt by up to 20%"
+      ],
+      [
+       "Pathfinder",
+       "Solo hunting speed +20 / 40 / 60 / 80 / 100%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Sandstorm • Eagle Wings • Dune General",
+     "Reduces opposing Attack, then helps nearby allies attack."
+    ]
+   }
+  ],
+  "sources": [
+   "roster50",
+   "hlevels112",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Damage control and solo hunts",
+   "generation": 1,
+   "rarity": "Epic · Purple",
+   "troop": "Lancer",
+   "roles": [
+    "Defense",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "valky",
+  "category": "Heroes",
+  "title": "Valky",
+  "summary": "If already developed, try her with Isabelle and Jack. Her exclusive bonus favors rally Lethality. Keep her for leading when Hera is on defense. A defensive first skill makes her a poor Bear joiner.",
+  "keywords": "Combat Legendary · Mythic Infantry Gen 1 Offensive infantry lead",
+  "sections": [
+   {
+    "heading": "Where to get Valky",
+    "body": [
+     "Featured packs."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Oath of Guardian",
+       "40% chance to halve incoming damage at maximum"
+      ],
+      [
+       "Echoes of Valhalla",
+       "Squad Attack up to 25%"
+      ],
+      [
+       "Nature's Balance",
+       "Squad Lethality up to 25%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Antler Assault • Spear Charge • Fury",
+     "Charge, knockback and stun, with Attack stacking when hit."
+    ]
+   }
+  ],
+  "sources": [
+   "roster51",
+   "ratio210",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Offensive infantry lead",
+   "generation": 1,
+   "rarity": "Legendary · Mythic",
+   "troop": "Infantry",
+   "roles": [
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "sebastian",
+  "category": "Heroes",
+  "title": "Sebastian",
+  "summary": "A developed Sebastian can keep leading alongside Jack. His first skill is also a steady damage choice when joining. Free players can cover that joining job with Rita or Hyeri.",
+  "keywords": "Combat Legendary · Mythic Infantry Gen 1 Rally captain and damage joiner",
+  "sections": [
+   {
+    "heading": "Where to get Sebastian",
+    "body": [
+     "Featured packs and some Hall of Lords ranking rewards."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Battle Ready",
+       "Up to 25% squad Lethality"
+      ],
+      [
+       "Way of the Blade",
+       "Up to 25% squad Attack"
+      ],
+      [
+       "Unrighteous Strike",
+       "Up to a 40% chance of 50% extra damage"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Combo Slash • Arcane Swordship • Onslaught",
+     "Area control and repeated strikes with a high-health Attack bonus."
+    ]
+   }
+  ],
+  "sources": [
+   "roster52",
+   "ratio210",
+   "ratio23",
+   "encyc17",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Rally captain and damage joiner",
+   "generation": 1,
+   "rarity": "Legendary · Mythic",
+   "troop": "Infantry",
+   "roles": [
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "isabelle",
+  "category": "Heroes",
+  "title": "Isabelle",
+  "summary": "Keep her when Mortis is newly recruited. Her defender Lethality widget and developed skills matter in a hold. Compare matching reports before switching. Use available dedicated shards first.",
+  "keywords": "Combat Defense Legendary · Mythic Lancer Gen 1 Keep a developed defender Isabella",
+  "sections": [
+   {
+    "heading": "Where to get Isabelle",
+    "body": [
+     "Seven-day sign-in gift and Hero Recruitment."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Rally Flag",
+       "Up to 40% chance to halve damage received"
+      ],
+      [
+       "Hero's Domain",
+       "At maximum, a 50% chance of 50% extra damage"
+      ],
+      [
+       "Youthful Rage",
+       "Up to 25% more squad damage"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Gallant Throw • Brave the Storm • Persistence",
+     "Area pin, single-target damage and faster attacks at low Health."
+    ]
+   }
+  ],
+  "sources": [
+   "roster53",
+   "hkey",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Keep a developed defender",
+   "generation": 1,
+   "rarity": "Legendary · Mythic",
+   "troop": "Lancer",
+   "roles": [
+    "Combat",
+    "Defense"
+   ]
+  }
+ },
+ {
+  "id": "porter",
+  "category": "Heroes",
+  "title": "Porter",
+  "summary": "Resourceful remains useful after Jack takes over your offensive Archer slot. Check it before a major build. His first skill helps defense and gives no Bear damage bonus.",
+  "keywords": "Defense Boosts Legendary · Mythic Archer Gen 1 Build faster for fewer resources",
+  "sections": [
+   {
+    "heading": "Where to get Porter",
+    "body": [
+     "Generation 1 Hero Roulette and Hall of Heroes."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Taskforce Training",
+       "Up to 10% Defense and 15% Health for squads"
+      ],
+      [
+       "Resourceful",
+       "Construction speed +3 / 6 / 9 / 12 / 15% and costs down by the same percentage"
+      ],
+      [
+       "Positional Battler",
+       "Squad Lethality up to 25%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Rapid Fire • Final Prayer • Superior Techniques",
+     "Multiple hits with a stun, defensive surge and faster attacks."
+    ]
+   }
+  ],
+  "sources": [
+   "roster54",
+   "hlevels19",
+   "lvl",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen1",
+   "boosts",
+   "formations"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Build faster for fewer resources",
+   "generation": 1,
+   "rarity": "Legendary · Mythic",
+   "troop": "Archer",
+   "roles": [
+    "Defense",
+    "Boosts"
+   ]
+  }
+ },
+ {
+  "id": "hera",
+  "category": "Heroes",
+  "title": "Hera",
+  "summary": "First F2P gem target when featured. Compare to Bane on your wall, or Valky for a specific defensive job. Keep Sebastian for leading attacks if he still outperforms her.",
+  "keywords": "Defense Combat Legendary · Mythic Infantry Gen 2 Infantry for the wall",
+  "sections": [
+   {
+    "heading": "Where to get Hera",
+    "body": [
+     "Hero Roulette when Hera is featured. Check the selected portrait before using chips."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Sundering Wound",
+       "20% chance to apply Sunder for three turns, up to 40% damage per turn"
+      ],
+      [
+       "Charisma",
+       "Up to 25% squad Attack"
+      ],
+      [
+       "Infinite Arsenal",
+       "At maximum, 50% chance to amplify incoming damage on enemies by 50%"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Hera or your existing infantry?",
+    "body": [
+     "For a city hold, try Hera / Isabelle / Porter. With Mortis ready, compare Hera / Mortis / Porter. The Unrighteous adds a defender Attack bonus through Dark Lady, up to 15%. That bonus belongs to the exclusive item.",
+     "Use the wheel for dedicated shards. Set a stop at a reachable chest. A fresh unlock is a trial, and sustained access to shards is what makes her a good free project.",
+     "The developer patched Sundering Wound. Older claims that it always fails on Bear need retesting. Use a steady Lethality hero to join while the interaction remains uncertain."
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Shield Strike • Agony Rush • Holy Might",
+     "Shield Strike exposes the target. Agony Rush restores up to 40% of her maximum Health once below half. Holy Might speeds up allied hero attacks."
+    ]
+   }
+  ],
+  "sources": [
+   "roster55",
+   "gen2",
+   "roulette",
+   "patch",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen2",
+   "formations",
+   "gear",
+   "shards",
+   "roulette"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Infantry for the wall",
+   "generation": 2,
+   "rarity": "Legendary · Mythic",
+   "troop": "Infantry",
+   "roles": [
+    "Defense",
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "mortis",
+  "category": "Heroes",
+  "title": "Mortis",
+  "summary": "Keep a developed Isabelle until Mortis wins the same Lancer comparison. Mortis can earn an earlier place in Arena if her heals save your front line. Her Expedition skills do not heal the infirmary.",
+  "keywords": "Defense Combat Legendary · Mythic Lancer Gen 2 Garrison support and hero healing",
+  "sections": [
+   {
+    "heading": "Where to get Mortis",
+    "body": [
+     "Look for her portrait in Hall of Lords rankings, Hero Rally and Daily Deals. Community sources also list Hall of Heroes in later generations."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Noble Path",
+       "Up to 15% Attack and 10% Defense"
+      ],
+      [
+       "Elixir of Strength",
+       "Up to a 25% chance of double damage"
+      ],
+      [
+       "Trial by Fire",
+       "Up to a 40% chance to halve incoming damage"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Mortis or Isabelle?",
+    "body": [
+     "Test Hera / Mortis / Porter with the same troop mix used for Hera / Isabelle / Porter. Compare severe injuries, duration and kills across several reports. Mortis favors survival and her exclusive defender Health can reach 15%. Isabelle brings defender Lethality through her own item.",
+     "A defense regular with a realistic next skill unlock can consider universal shards after recruitment. A free player with only scattered ranking rewards should wait. Low spenders should price the whole upgrade before buying the first offer.",
+     "Noble Path can help as a mixed attack and defense contribution. For a Bear march choose an equally trained Rita or Hyeri first."
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Rejuvenating Plea • Redeemer • Intimidation",
+     "Rejuvenating Plea heals all allies by up to 280% of Attack. Redeemer heals the weakest for up to 140%. Intimidation briefly disables a target."
+    ]
+   }
+  ],
+  "sources": [
+   "roster56",
+   "genJJ",
+   "hallM",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen2",
+   "formations",
+   "gear",
+   "shards",
+   "roulette"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Garrison support and hero healing",
+   "generation": 2,
+   "rarity": "Legendary · Mythic",
+   "troop": "Lancer",
+   "roles": [
+    "Defense",
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "jack",
+  "category": "Heroes",
+  "title": "Jack",
+  "summary": "Compare Jack against your current attacking Archer, often Porter or Cyprus. Give him compatible gear for the test. Keep Hyeri or Miko first when joining to contribute a predictable bonus.",
+  "keywords": "Combat Legendary · Mythic Archer Gen 2 Archer for offensive rallies",
+  "sections": [
+   {
+    "heading": "Where to get Jack",
+    "body": [
+     "Hall of Heroes. Check the period and currency on the Jack exchange row."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Wild Card",
+       "Up to a 40% chance to deal 50% extra damage"
+      ],
+      [
+       "Rumhead",
+       "At maximum, a 20% chance to halve opposing Lethality for two turns"
+      ],
+      [
+       "Dynamo",
+       "Up to a 50% chance to deal 50% extra damage"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "When Jack deserves shards",
+    "body": [
+     "Try Sebastian / Isabelle / Jack if you have Sebastian. Otherwise test Hera / Isabelle / Jack. His exclusive rally Lethality can reach 15%. Gear and this item matter most when you lead. Wild Card alone cannot reproduce a full leader build.",
+     "If you lead regularly, Jack is a candidate for universal shards after recruitment. Decide which star you can finish. If you mostly fill rallies, keep the shards and work on Rita or Hyeri. A low spender should compare the exact unlock price with the price of reaching a playable skill level.",
+     "The Gold Key pool is separate. Only count Jack as a possible drop when he appears under the current recruitment probabilities."
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Tidal Rush • Fermented Blow • Lucky Hit",
+     "Tidal Rush hits an area and immobilizes. Fermented Blow adds splash damage. Lucky Hit stuns after each five strikes."
+    ]
+   }
+  ],
+  "sources": [
+   "roster57",
+   "gen2",
+   "hall",
+   "ratio210",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen2",
+   "formations",
+   "gear",
+   "shards",
+   "roulette"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Archer for offensive rallies",
+   "generation": 2,
+   "rarity": "Legendary · Mythic",
+   "troop": "Archer",
+   "roles": [
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "lulu",
+  "category": "Heroes",
+  "title": "Lulu",
+  "summary": "When she appears on your wheel, compare Lulu with Isabelle on attack. Keep Mortis for defense. Her first effect is variable, so retain Rita for joining.",
+  "keywords": "Combat Legendary · Mythic Lancer Gen 3 Future rally Lancer",
+  "sections": [
+   {
+    "heading": "Where to get Lulu",
+    "body": [
+     "Featured Hero Roulette."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Evil Eye",
+       "Chance to increase damage taken by enemies"
+      ],
+      [
+       "The Favor",
+       "Chance to boost squad Attack"
+      ],
+      [
+       "The Shield",
+       "Chance to reduce incoming damage"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Dichotomy • Change of Fate • Turn Card",
+     "Variable damage, control and healing."
+    ]
+   }
+  ],
+  "sources": [
+   "genall24",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen3",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Future rally Lancer",
+   "generation": 3,
+   "rarity": "Legendary · Mythic",
+   "troop": "Lancer",
+   "roles": [
+    "Combat"
+   ]
+  }
+ },
+ {
+  "id": "leonhart",
+  "category": "Heroes",
+  "title": "Leonhart",
+  "summary": "Test as a replacement for Hera in a hold. His first skill also gives a reason to use him for reinforcement. Keep your established captain until you can match skill investment.",
+  "keywords": "Defense Legendary · Mythic Infantry Gen 3 Future defensive infantry",
+  "sections": [
+   {
+    "heading": "Where to get Leonhart",
+    "body": [
+     "Hall of Heroes."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "Holy Warrior",
+       "Reduces enemy Attack"
+      ],
+      [
+       "Conviction",
+       "Reduces damage received"
+      ],
+      [
+       "Exhortation",
+       "Raises squad Health"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Ground Shock • Veterancy • Hammer of Justice",
+     "Slows attacks, builds Defense and can stun."
+    ]
+   }
+  ],
+  "sources": [
+   "genall25",
+   "ratio23",
+   "vers",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen3",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Future defensive infantry",
+   "generation": 3,
+   "rarity": "Legendary · Mythic",
+   "troop": "Infantry",
+   "roles": [
+    "Defense"
+   ]
+  }
+ },
+ {
+  "id": "zane",
+  "category": "Heroes",
+  "title": "Zane",
+  "summary": "Compare with Porter in a defensive report. Keep Jack for leading attacks unless your results consistently favor a change.",
+  "keywords": "Defense Legendary · Mythic Archer Gen 3 Future garrison Archer",
+  "sections": [
+   {
+    "heading": "Where to get Zane",
+    "body": [
+     "Featured hero events."
+    ]
+   },
+   {
+    "heading": "Expedition skills",
+    "body": [
+     [
+      [
+       "Expedition skill",
+       "Effect at listed levels or maximum"
+      ],
+      [
+       "The Tempest",
+       "Chance of extra damage over three turns"
+      ],
+      [
+       "The Resistance",
+       "Chance to cut opposing Lethality"
+      ],
+      [
+       "The Celebration",
+       "Increases squad Health"
+      ]
+     ]
+    ]
+   },
+   {
+    "heading": "Conquest and Arena",
+    "body": [
+     "Fatal Attraction • Game of Chance • Sound of Silence",
+     "Area stun, a risky hit that can heal the target, and silence."
+    ]
+   }
+  ],
+  "sources": [
+   "genall26",
+   "ratio23",
+   "ratio237",
+   "help5"
+  ],
+  "related": [
+   "gen3",
+   "formations",
+   "gear"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "hero": {
+   "role": "Future garrison Archer",
+   "generation": 3,
+   "rarity": "Legendary · Mythic",
+   "troop": "Archer",
+   "roles": [
+    "Defense"
+   ]
+  }
+ }
+]
