@@ -40,9 +40,164 @@
  "featured": [
   "gen2",
   "formations",
-  "boosts",
+  "orders",
   "castle",
-  "swordland",
-  "bear"
+  "trial",
+  "gathering"
+ ],
+ "quickTips": [
+  {
+   "id": "quick-trial",
+   "title": "Realm Trial Formations",
+   "body": "FYR starting splits • Infantry / Lancers / Archers\nColiseum 50% 20% 30%\nForest of Life 50% 15% 35%\nCrystal Cave 60% 20% 20%\nKnowledge Nexus 50% 20% 30%\nMolten Fort 60% 15% 25%\nRadiant Spire 50% 15% 35%\nTry one change at a time and compare reports.",
+   "guide": "trial",
+   "date": "2026-12-13",
+   "sources": [
+    "zoneGuide",
+    "trialStats",
+    "encyc19"
+   ],
+   "keywords": "Realm Trial formations Mystic Trial ratio 50 20 30 50 15 35 60 20 20 50 20 30 60 15 25 50 15 35",
+   "topic": "trial",
+   "also": [
+    "formations",
+    "coliseum",
+    "forest",
+    "cave",
+    "nexus",
+    "molten",
+    "spire"
+   ]
+  },
+  {
+   "id": "quick-orders",
+   "title": "Lord’s Orders before a big build",
+   "body": "Short on RSS? Try Productivity Day first, then Rush Job for instant worksite resources. Check Mood and use Festivities if needed. Open boxes only for the remaining gap. Once the builder and prerequisites are ready, activate Double Time and start the upgrade while it’s active. On a 10-day timer, a 20% cut saves 48 hours!",
+   "guide": "orders",
+   "date": "2026-12-13",
+   "sources": [
+    "decrees",
+    "tc2",
+    "buildTime"
+   ],
+   "keywords": "lord orders lords orders decrees construction boost upgrade town center TC30 building free resources",
+   "topic": "growth",
+   "also": [
+    "tc30",
+    "boosts",
+    "resources"
+   ]
+  },
+  {
+   "id": "quick-night",
+   "title": "Put every spare march to work overnight",
+   "body": "Quiet map all night and no FYR duty? Send all spare marches to gather before you sleep. Split troops by load so the first tile doesn’t take them all. Match the return times to when you’ll wake up. War or KE coming? Recall ordinary tile marches. Your city shield won’t protect them.",
+   "guide": "gathering",
+   "date": "2026-12-13",
+   "sources": [
+    "dailyRoutine",
+    "bguide",
+    "ke",
+    "patch"
+   ],
+   "keywords": "asleep night sleeping before bed marches gathering overnight queues F2P rss",
+   "topic": "night",
+   "also": [
+    "overnight"
+   ]
+  },
+  {
+   "id": "quick-turrets",
+   "title": "King’s Castle • friendly turrets can still hit",
+   "body": "A rotation agreement won’t stop another alliance’s turret firing on FYR while we hold the Castle. The longer they hold it, the faster it can fire. Agree on all four turrets before the handover. After each hit, check infirmary space before sending relief.",
+   "guide": "castle",
+   "date": "2026-12-13",
+   "sources": [
+    "help43",
+    "help45",
+    "help5"
+   ],
+   "keywords": "kings castle rotation turret attacks points",
+   "topic": "castle",
+   "also": []
+  },
+  {
+   "id": "quick-handover",
+   "title": "King’s Castle • watch the rally timer",
+   "body": "A full garrison won’t cancel a King’s Castle or Cannon Tower rally. It can still leave when the timer ends. If a partner takes over early, flag any pending rallies to R4/R5 right away. Share the target and time left so the captain can act before launch.",
+   "guide": "castle",
+   "date": "2026-12-13",
+   "sources": [
+    "patch",
+    "help43"
+   ],
+   "keywords": "kings castle handover turret reinforcement full",
+   "topic": "castle",
+   "also": []
+  },
+  {
+   "id": "quick-relocate",
+   "title": "King’s Castle • save a teleport",
+   "body": "Check the end of Castle protection and count back two hours. Get outside the red Alert Zone before that point to avoid a forced random relocation. Compare arrival times again before joining a rally. A short route across the Relic can take longer than it looks.",
+   "guide": "castle",
+   "date": "2026-12-13",
+   "sources": [
+    "help43"
+   ],
+   "keywords": "kings castle random teleport timer staging rally",
+   "topic": "castle",
+   "also": [
+    "teleport"
+   ]
+  },
+  {
+   "id": "quick-safe-node",
+   "title": "One gathering march can stay safe",
+   "body": "If FYR has a Secured Alliance Gathering Node, each member can send one protected squad there. Check the exact destination before bed. An ordinary tile inside alliance territory is still exposed, even under a city shield.",
+   "guide": "overnight",
+   "date": "2026-12-13",
+   "sources": [
+    "patch",
+    "ke",
+    "bguide"
+   ],
+   "keywords": "overnight asleep night marches gathering RSS protected alliance KE",
+   "topic": "night",
+   "also": [
+    "gathering"
+   ]
+  },
+  {
+   "id": "quick-autojoin",
+   "title": "Save a march for the job you want",
+   "body": "Check Auto-Join in Alliance Wars before logging off. You can limit how many queues it may use, or allow it only while offline. Reserve the marches you need for gathering and FYR calls. Check the Guard Station too if your wall heroes keep leaving.",
+   "guide": "marches",
+   "date": "2026-12-13",
+   "sources": [
+    "patch"
+   ],
+   "keywords": "auto join rally queues offline heroes garrison defense march limit",
+   "topic": "growth",
+   "also": [
+    "overnight",
+    "rallies"
+   ]
+  },
+  {
+   "id": "quick-star",
+   "title": "Find your captain before the rush",
+   "body": "Open Alliance Wars and star your assigned captain’s rally. Their next rallies move up the list. When several timers are running, check the target and first hero before tapping Join. A favorite captain may still be leading a different job.",
+   "guide": "rallies",
+   "date": "2026-12-13",
+   "sources": [
+    "patch",
+    "help5"
+   ],
+   "keywords": "rally favorite favourite star alliance wars join attacks",
+   "topic": "growth",
+   "also": [
+    "formations"
+   ]
+  }
  ]
 }

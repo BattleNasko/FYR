@@ -24,6 +24,7 @@ jobs:
       - name: Collect public site files
         run: |
           mkdir -p public/data
+          cp -R icons public/
           cp index.html app.js art.js style.css fonts.css fonts.txt public/
           cp data/{empire,events,guides,heroes,sources,tips}.json public/data/
       - uses: actions/upload-pages-artifact@v4

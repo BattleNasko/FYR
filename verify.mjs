@@ -49,6 +49,37 @@ for(let i=0;i<data.tips.length;i++){
  assert(env.home().includes(run('date')(t.date)));assert(!env.matches(t.title,'Tips','','').some(a=>a.g.date>t.date));
  events.click({target:{closest:k=>k==='button'?{dataset:{copy:'tip-'+t.date},closest(){}}:null}});assert.equal(clip,t.title+'\n\n'+t.body)
 }
+// Check instant tips independently so future daily entries remain hidden until 09:00.
+const quickIDs=new Set();
+for(const t of data.empire.quickTips){
+ assert.match(t.id,/^quick-[a-z0-9-]+$/);assert(!quickIDs.has(t.id));quickIDs.add(t.id);
+ checkDay(t.date);assert(ids.has(t.guide));assert((t.also||[]).every(k=>ids.has(k)));
+ assert(t.sources.length&&t.sources.every(k=>data.sources[k]));
+ assert(t.title&&t.body&&(t.title+'\n\n'+t.body).length<=500);
+ events.click({target:{closest:k=>k==='button'?{dataset:{copy:t.id},closest(){}}:null}});
+ assert.equal(clip,t.title+'\n\n'+t.body);
+ assert(env.article(run('byID')[t.guide]).includes('data-copy="'+t.id+'"'));
+}
+const rows=run('byID.trial.sections[0].body[0]').slice(1);
+assert.equal(rows.length,6);for(let r of rows){
+ assert.equal(r.slice(1).reduce((sum,n)=>sum+parseInt(n),0),100);
+ assert(run("byID['quick-trial'].body").includes(r.join(' ')));
+}
+for(const pair of [['Lord Orders','orders'],['Lord’s Orders','quick-orders'],['construction boost','orders'],['Rush Job','orders'],['sleep gathering','quick-night'],['all marches','quick-night'],['King’s Castle','castle'],['turret','quick-turrets'],['Realm Trial formations','quick-trial'],['60/15/25','quick-trial'],['50% 20% 30%','trial'],['Forest of Life','quick-trial']])expect(...pair);
+env.render(false,'#tips?kind=castle');
+assert.equal((mock('#results').innerHTML.match(/data-copy="/g)||[]).length,data.empire.quickTips.filter(t=>t.topic==='castle').length);
+env.render(false,'#tips?kind=daily');assert(!mock('#results').innerHTML.includes('data-copy="quick-'));
+const badges=new Set();
+for(const g of all){
+ const html=env.brief(g);if(g.hero||g.category==='Events')assert(html.includes('class="badge '),g.id);
+ if(g.hero)assert(html.includes('icons/'+g.id+'.webp'));
+ const img=html.match(/src="(icons\/[^"]+)"/);
+ if(img){
+  const buffer=fs.readFileSync(img[1]);assert.equal(buffer.toString('ascii',8,12),'WEBP');badges.add(img[1])
+ }
+}
+assert.equal(badges.size,fs.readdirSync('icons').length);
+console.log(quickIDs.size+' shareable tips and '+badges.size+' WebP thumbnails checked');
 let routes=new Set(['home','heroes','tips','events','guides','progress','about','search','saved','formations',...Object.keys(run('byID')).map(i=>'guide/'+i)]);
 let links=new Set();
 for(let route of routes){

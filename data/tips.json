@@ -47,14 +47,13 @@
  },
  {
   "date": "2026-12-17",
-  "title": "Start with the builder ready",
-  "body": "Before your next big upgrade, check Porter’s Resourceful level and the actual cost. Have everything ready before using Double Time, then start during the effect. Ask for alliance help before spending minutes.",
-  "guide": "boosts",
+  "title": "Count the boxes you can keep",
+  "body": "Before a big build, try Lord’s Orders in this order. Use Productivity Day, then Rush Job. Recheck the upgrade bill and open only enough boxes for the shortfall. With the builder free, activate Double Time and tap Upgrade before it expires. A 5-day timer drops to 4 days with a 20% cut.",
+  "guide": "orders",
   "sources": [
-   "hlevels19",
-   "hlevels",
-   "hlevels117",
-   "hlevels119"
+   "decrees",
+   "tc2",
+   "buildTime"
   ]
  },
  {
@@ -94,14 +93,14 @@
  },
  {
   "date": "2026-12-21",
-  "title": "Choose the quickest round trip",
-  "body": "Count travel both ways. A closer tile can yield more per hour even if it is smaller. Put Rogers on wood, Ogg on iron, Herm on stone and Sylvie on bread. Keep a queue free for FYR calls.",
+  "title": "Will all your marches last the night?",
+  "body": "A close tile with only two hours left means hours of idle time while you sleep. On a quiet night, send every spare march to gather. Split the troops by load first and check tile stock against your return time. If war or KE is due, recall exposed marches before bed.",
   "guide": "gathering",
   "sources": [
-   "hlevels123",
-   "hlevels122",
-   "hlevels120",
-   "hlevels121"
+   "dailyRoutine",
+   "bguide",
+   "ke",
+   "patch"
   ]
  },
  {
@@ -286,13 +285,13 @@
  },
  {
   "date": "2027-01-07",
-  "title": "Upgrade the stat that counts",
-  "body": "Stuck in Realm Trial? Knowledge Nexus focuses on research and Molten Fort tests Lord Gear. Check the active bonuses before using materials. A new hero upgrade may do nothing in that zone.",
+  "title": "Realm Trial • what counts in each zone?",
+  "body": "Forest of Life counts pets, while Crystal Cave counts Lord Charms. Try FYR’s 50/15/35 split in the Forest and 60/20/20 in the Cave, in Infantry/Lancer/Archer order. Compare a retry before spending materials. A new hero upgrade won’t help in those two zones.",
   "guide": "trial",
   "sources": [
-   "encyc19",
-   "encyc198",
-   "evtM"
+   "zoneGuide",
+   "trialStats",
+   "encyc19"
   ]
  },
  {

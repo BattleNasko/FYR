@@ -134,7 +134,7 @@
   "category": "Events",
   "title": "King’s Castle and turret control",
   "summary": "If FYR holds the Castle and another alliance holds a turret, that turret can still hit FYR. A rotation agreement has no switch inside the game.",
-  "keywords": "kings castle king castle battle turret cannon tower rotation agreement diplomacy occupation reinforcement",
+  "keywords": "kings castle king castle battle turret cannon tower rotation agreement diplomacy occupation reinforcement kings castle king castle cannon tower relocation Alert Zone full garrison rally turrets",
   "sections": [
    {
     "heading": "Win condition and points",
@@ -148,6 +148,17 @@
     "body": [
      "A turret controlled by the Castle holder does not fire on that holder. A different alliance’s turret can. Its firing interval shortens with sustained occupation. A friendly tag or a diplomatic pact does not shut it off.",
      "Example. If three alliances agree that FYR takes the first Castle, settle the turret plan too. Agree who takes which objective, who stops when a threshold is reached and how a handover is called. An agreement is a player decision. Get the live call before contesting a partner."
+    ]
+   },
+   {
+    "heading": "Three things a rotation can miss",
+    "body": [
+     [
+      "Read the protection end time. Cities inside the red Alert Zone two hours before protection ends face random relocation. Stage outside the zone and check travel time again. Crossing the Relic slows marches.",
+      "Compare arrival times with the rally captain. A full garrison no longer stops a Castle or Cannon Tower rally from leaving on the timer. If control changes, call out any pending rally before the handover.",
+      "Get relief in place before your strongest defender leaves. The garrison uses the strongest bonuses and can draw first skills from other participants. Check the active bonuses again after a swap, then read the infirmary total before committing another wave."
+     ],
+     "A member can contribute occupation points at an assigned turret. The game factors troop power into occupation points. Ask the officer which turret is safe for the rotation before trying to score."
     ]
    },
    {
@@ -768,8 +779,59 @@
   "category": "Events",
   "title": "Realm Trial",
   "summary": "Each zone tests different account upgrades. Community guides report loaned T10 troops in the first five zones and no permanent losses in the trials.",
-  "keywords": "Mystic Trial",
+  "keywords": "Mystic Trial Mystic Trial Realm Trial formations percentage split troop ratios 50 20 30 50 15 35 60 20 20 50 20 30 60 15 25 50 15 35",
   "sections": [
+   {
+    "heading": "Realm Trial formations",
+    "body": [
+     [
+      [
+       "Zone",
+       "Infantry",
+       "Lancers",
+       "Archers"
+      ],
+      [
+       "Coliseum",
+       "50%",
+       "20%",
+       "30%"
+      ],
+      [
+       "Forest of Life",
+       "50%",
+       "15%",
+       "35%"
+      ],
+      [
+       "Crystal Cave",
+       "60%",
+       "20%",
+       "20%"
+      ],
+      [
+       "Knowledge Nexus",
+       "50%",
+       "20%",
+       "30%"
+      ],
+      [
+       "Molten Fort",
+       "60%",
+       "15%",
+       "25%"
+      ],
+      [
+       "Radiant Spire",
+       "50%",
+       "15%",
+       "35%"
+      ]
+     ],
+     "These are FYR’s starting ratios for Empire 79. The game rules determine which bonuses count. Community guides vary on the split, so compare attempts on the same stage before investing materials.",
+     "For example, with 100,000 troops at Molten Fort, set 60,000 Infantry, 15,000 Lancers and 25,000 Archers. If your front line collapses early, try moving five percentage points from the back line to Infantry. Change one thing per attempt."
+    ]
+   },
    {
     "heading": "Before you start",
     "body": [
@@ -786,7 +848,9 @@
   "sources": [
    "encyc19",
    "encyc198",
-   "evtM"
+   "evtM",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "coliseum",
@@ -794,7 +858,8 @@
    "cave",
    "nexus",
    "molten",
-   "spire"
+   "spire",
+   "formations"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -804,11 +869,12 @@
   "category": "Events",
   "title": "Coliseum",
   "summary": "Realm Trial zone focused on heroes and Hero Gear.",
-  "keywords": "colosseum",
+  "keywords": "colosseum Realm Trial formations Mystic Trial ratio 50 20 30 infantry lancers archers",
   "sections": [
    {
     "heading": "Before you start",
     "body": [
+     "FYR starting formation for Coliseum • 50% Infantry, 20% Lancers, 30% Archers. Compare this with your last report on the same stage. Keep the other settings unchanged for a fair test.",
      "Equip the three heroes you intend to use. Check their Expedition skill levels."
     ]
    },
@@ -822,7 +888,9 @@
   "sources": [
    "evtM",
    "encyc19",
-   "encyc198"
+   "encyc198",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "trial",
@@ -836,11 +904,12 @@
   "category": "Events",
   "title": "Forest of Life",
   "summary": "Realm Trial zone focused on pets.",
-  "keywords": "pet event",
+  "keywords": "pet event Realm Trial formations Mystic Trial ratio 50 15 35 infantry lancers archers",
   "sections": [
    {
     "heading": "Before you start",
     "body": [
+     "FYR starting formation for Forest of Life • 50% Infantry, 15% Lancers, 35% Archers. Compare this with your last report on the same stage. Keep the other settings unchanged for a fair test.",
      "Inspect which pet stats are included. Keep a note of your score before a planned pet upgrade."
     ]
    },
@@ -854,7 +923,9 @@
   "sources": [
    "evtM",
    "encyc19",
-   "encyc198"
+   "encyc198",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "trial",
@@ -868,11 +939,12 @@
   "category": "Events",
   "title": "Crystal Cave",
   "summary": "Realm Trial zone focused on Lord Charms.",
-  "keywords": "charms",
+  "keywords": "charms Realm Trial formations Mystic Trial ratio 60 20 20 infantry lancers archers",
   "sections": [
    {
     "heading": "Before you start",
     "body": [
+     "FYR starting formation for Crystal Cave • 60% Infantry, 20% Lancers, 20% Archers. Compare this with your last report on the same stage. Keep the other settings unchanged for a fair test.",
      "Check your weakest troop class and whether its Lord Gear has been enhanced."
     ]
    },
@@ -886,7 +958,9 @@
   "sources": [
    "evtM",
    "encyc19",
-   "encyc198"
+   "encyc198",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "trial",
@@ -900,11 +974,12 @@
   "category": "Events",
   "title": "Knowledge Nexus",
   "summary": "Realm Trial zone focused on research.",
-  "keywords": "academy tech",
+  "keywords": "academy tech Realm Trial formations Mystic Trial ratio 50 20 30 infantry lancers archers",
   "sections": [
    {
     "heading": "Before you start",
     "body": [
+     "FYR starting formation for Knowledge Nexus • 50% Infantry, 20% Lancers, 30% Archers. Compare this with your last report on the same stage. Keep the other settings unchanged for a fair test.",
      "Read the permitted battle technology and note the first troop line to fail."
     ]
    },
@@ -918,7 +993,9 @@
   "sources": [
    "evtM",
    "encyc19",
-   "encyc198"
+   "encyc198",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "trial",
@@ -932,11 +1009,12 @@
   "category": "Events",
   "title": "Molten Fort",
   "summary": "Realm Trial zone focused on Lord Gear.",
-  "keywords": "molten fortress",
+  "keywords": "molten fortress Realm Trial formations Mystic Trial ratio 60 15 25 infantry lancers archers",
   "sections": [
    {
     "heading": "Before you start",
     "body": [
+     "FYR starting formation for Molten Fort • 60% Infantry, 15% Lancers, 25% Archers. Compare this with your last report on the same stage. Keep the other settings unchanged for a fair test.",
      "Compare your weakest equipped piece and the next set threshold."
     ]
    },
@@ -950,7 +1028,9 @@
   "sources": [
    "evtM",
    "encyc19",
-   "encyc198"
+   "encyc198",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "trial",
@@ -964,11 +1044,12 @@
   "category": "Events",
   "title": "Radiant Spire",
   "summary": "Realm Trial zone focused on your own troops and the full march.",
-  "keywords": "radiant spires",
+  "keywords": "radiant spires Realm Trial formations Mystic Trial ratio 50 15 35 infantry lancers archers",
   "sections": [
    {
     "heading": "Before you start",
     "body": [
+     "FYR starting formation for Radiant Spire • 50% Infantry, 15% Lancers, 35% Archers. Compare this with your last report on the same stage. Keep the other settings unchanged for a fair test.",
      "Check your top tiers and saved Expedition trio. Review how many troops are available."
     ]
    },
@@ -982,7 +1063,9 @@
   "sources": [
    "evtM",
    "encyc19",
-   "encyc198"
+   "encyc198",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "trial",

@@ -313,7 +313,7 @@
   "category": "Formations",
   "title": "Hero formations by activity",
   "summary": "Choose the job first. When joining, the first hero matters most. Leaders should compare all three kits. Ratios below are community starting points in Infantry / Lancer / Archer order.",
-  "keywords": "cheat sheet ratio wall reinforcement first position solo attack bear trap garrison turret battle pve exploration",
+  "keywords": "cheat sheet ratio wall reinforcement first position solo attack bear trap garrison turret battle pve exploration Mystic Trial Realm Trial formations percentage split troop ratios 50 20 30 50 15 35 60 20 20 50 20 30 60 15 25 50 15 35",
   "sections": [
    {
     "heading": "Rally and garrison quick picks",
@@ -390,6 +390,57 @@
      ],
      "Free early is a fallback. Bane buys time, Rita and Hyeri add Lethality. On attack, the rally bonuses of developed Sebastian and Jack favor leading. For defense, Porter supplies Health and Defense and his exclusive item supports defenders. A full Gen 2 trio is a comparison option, not an automatic upgrade.",
      "Use 50 / 20 / 30 as a first attack-rally test. For a building hold try 60 / 20 / 20. A member sending one type to meet a called shortage should follow the captain. A city uses the available home garrison. Check the Guard Station before sending anyone out."
+    ]
+   },
+   {
+    "heading": "Realm Trial formations",
+    "body": [
+     [
+      [
+       "Zone",
+       "Infantry",
+       "Lancers",
+       "Archers"
+      ],
+      [
+       "Coliseum",
+       "50%",
+       "20%",
+       "30%"
+      ],
+      [
+       "Forest of Life",
+       "50%",
+       "15%",
+       "35%"
+      ],
+      [
+       "Crystal Cave",
+       "60%",
+       "20%",
+       "20%"
+      ],
+      [
+       "Knowledge Nexus",
+       "50%",
+       "20%",
+       "30%"
+      ],
+      [
+       "Molten Fort",
+       "60%",
+       "15%",
+       "25%"
+      ],
+      [
+       "Radiant Spire",
+       "50%",
+       "15%",
+       "35%"
+      ]
+     ],
+     "These are FYR’s starting ratios for Empire 79. The game rules determine which bonuses count. Community guides vary on the split, so compare attempts on the same stage before investing materials.",
+     "For example, with 100,000 troops at Molten Fort, set 60,000 Infantry, 15,000 Lancers and 25,000 Archers. If your front line collapses early, try moving five percentage points from the back line to Infantry. Change one thing per attempt."
     ]
    },
    {
@@ -486,7 +537,9 @@
    "encyc19",
    "encyc10",
    "sland",
-   "bguide"
+   "bguide",
+   "zoneGuide",
+   "trialStats"
   ],
   "related": [
    "rallies",
@@ -496,7 +549,8 @@
    "swordland",
    "gen2",
    "gathering",
-   "arena"
+   "arena",
+   "trial"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -750,13 +804,14 @@
   "category": "Defense",
   "title": "Overnight safety checklist",
   "summary": "Before you log off, decide how long you will be away and check what can be attacked during that time.",
-  "keywords": "sleep shield defense safety night",
+  "keywords": "sleep shield defense safety night overnight night asleep sleeping sleep bedtime all marches spare queues gathering rss KE",
   "sections": [
    {
     "heading": "Before logging off",
     "body": [
      [
       "Check alliance mail for battle windows. Compare your shield end time with your actual return, including a delay.",
+      "Quiet map until you wake up, with no FYR duty? Send all spare marches to gather. Split troop load between tiles, then check return times. Reserve a march if you are on call.",
       "Recall ordinary tile marches during war. Your city shield cannot cover them. If FYR has placed a Secured Alliance Gathering Node, the developer allows one protected gathering squad there per member.",
       "Heal severe injuries and check your wall heroes. Review automatic rally settings so your defenders stay available.",
       "Keep unopened boxes in the backpack. Commit exposed resources to a planned upgrade if the cost makes sense.",
@@ -777,7 +832,9 @@
    "doom",
    "help7",
    "patch",
-   "help5"
+   "help5",
+   "ke",
+   "dailyRoutine"
   ],
   "related": [
    "defense",
@@ -895,7 +952,8 @@
    "f2p",
    "alliance",
    "marches",
-   "glossary"
+   "glossary",
+   "orders"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -905,13 +963,14 @@
   "category": "Growth",
   "title": "Town Center road to TC30",
   "summary": "Plan the Embassy plus the second gate building. For TC30 the community tables list Embassy 29 and Archer Camp 29.",
-  "keywords": "Town Hall C30 TC29 T10 TC30 construction cost Porter upgrade requirements",
+  "keywords": "Town Hall C30 TC29 T10 TC30 construction cost Porter upgrade requirements Lord Orders Double Time Productivity Day Rush Job construction",
   "sections": [
    {
     "heading": "Before the final stretch",
     "body": [
      "TC9 requires Embassy 8 and Infirmary 1. TC10 calls for Archer Camp 9 and Academy 1. From TC11 keep an eye on Embassy upgrades. TC12 also needs Command Center 1. From TC13, plan the second building several steps ahead.",
-     "At TC15, the daily mission badge starts the following day. At TC20 reserve Forgehammers for your main compatible gear. At TC22 review Lord Gear. At TC25 start Charms after enhancing the relevant piece."
+     "At TC15, the daily mission badge starts the following day. At TC20 reserve Forgehammers for your main compatible gear. At TC22 review Lord Gear. At TC25 start Charms after enhancing the relevant piece.",
+     "Before a big TC upgrade, use Productivity Day before Rush Job if available. Recheck the missing resources before opening boxes. Activate Double Time only once you can tap Upgrade. See Lord’s Orders below for the full sequence."
     ]
    },
    {
@@ -1075,7 +1134,8 @@
    "help10",
    "help4",
    "help23",
-   "help24"
+   "help24",
+   "decrees"
   ],
   "related": [
    "start",
@@ -1083,7 +1143,8 @@
    "resources",
    "research",
    "gear",
-   "truegold"
+   "truegold",
+   "orders"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -1325,7 +1386,8 @@
    "research",
    "gen2",
    "start",
-   "gathering"
+   "gathering",
+   "orders"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -1525,7 +1587,8 @@
    "tc30",
    "gems",
    "overnight",
-   "alliance"
+   "alliance",
+   "orders"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -1604,7 +1667,7 @@
   "category": "Heroes",
   "title": "Development and boost heroes",
   "summary": "Porter supports construction, Hyeri helps research and Miko speeds up healing. Use the activity preview to confirm the effect before spending.",
-  "keywords": "construction cost development economic gathering training production carrying capacity march speed bonus passive stack",
+  "keywords": "construction cost development economic gathering training production carrying capacity march speed bonus passive stack Lord Orders Double Time Productivity Day Rush Job construction",
   "sections": [
    {
     "heading": "City and hunt bonuses",
@@ -1685,6 +1748,7 @@
    {
     "heading": "Combine boosts in order",
     "body": [
+     "Short on resources? In Lord’s Orders, try Productivity Day followed by Rush Job before starting the construction boost. The first increases worksite output and the second pays out immediately.",
      [
       "Prepare the bill, requirements and a free queue. Check permanent research, alliance bonuses, hero levels and active VIP.",
       "If unlocked, read the pet skill first. Trigger Gray Wolf’s short construction effect and the Double Time decree only when ready to start. Check the new duration.",
@@ -1716,7 +1780,8 @@
    "petG",
    "help96",
    "patch",
-   "help26"
+   "help26",
+   "decrees"
   ],
   "related": [
    "porter",
@@ -1724,7 +1789,8 @@
    "miko",
    "thora",
    "gathering",
-   "pets"
+   "pets",
+   "orders"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -1734,7 +1800,7 @@
   "category": "Gathering",
   "title": "Gather more with each march",
   "summary": "Pair a matching specialist with enough troop load to finish the tile. Plan the round trip before using a temporary speed item.",
-  "keywords": "tile gathering efficiency wood bread stone iron load production resources farming boost active already",
+  "keywords": "tile gathering efficiency wood bread stone iron load production resources farming boost active already overnight night asleep sleeping sleep bedtime all marches spare queues gathering rss KE",
   "sections": [
    {
     "heading": "Four gathering presets",
@@ -1767,6 +1833,18 @@
       ]
      ],
      "Send specialists separately. Use the matching hero first for easy recognition. A first-slot multiplier for gathering is unverified. Choose troops by the displayed load. Overfilling one tile can leave your next squad too small."
+    ]
+   },
+   {
+    "heading": "Before bed • every spare march",
+    "body": [
+     "Check alliance mail and the next battle window. If the map is quiet for your whole absence and you have no duty, send every spare march to gather. Decide which upgrade you want to start in the morning and gather its shortages first.",
+     [
+      "Divide your troops between marches before dispatching. Compare the remaining tile stock with each squad’s load. Sending the maximum to the first tile can leave the last squads without enough carrying capacity.",
+      "Five queues and iron is your biggest shortage? Try two iron marches and one each for stone, wood and bread. Put Ogg on one iron march, Herm on stone, Rogers on wood and Sylvie on bread.",
+      "If you will sleep for eight hours, a small tile that empties after two hours can leave a queue idle for most of the night. Check the return estimate as well as tile level. Time marches to be home before the next FYR call."
+     ],
+     "During a Kill Event or war, bring ordinary tile marches home. A city shield does not protect them. If FYR has unlocked and placed a Secured Alliance Gathering Node, use its one safe squad slot per member."
     ]
    },
    {
@@ -1811,7 +1889,9 @@
    "help80",
    "patch",
    "petG",
-   "help26"
+   "help26",
+   "ke",
+   "dailyRoutine"
   ],
   "related": [
    "boosts",
@@ -1821,7 +1901,9 @@
    "rogers",
    "herm",
    "ogg",
-   "eternity"
+   "eternity",
+   "overnight",
+   "orders"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -2230,6 +2312,61 @@
    "formations",
    "marches",
    "combat"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "orders",
+  "category": "Growth",
+  "title": "Lord’s Orders for big upgrades",
+  "summary": "Get more resources from your worksites before opening boxes. Save Double Time for the moment you can start a long build.",
+  "keywords": "lord orders lords orders decrees court of justice rss resources upgrade construction boost building TC30 town center speed time discount rush job productivity day Porter mood double time",
+  "sections": [
+   {
+    "heading": "Get the resources first",
+    "body": [
+     [
+      "Open the building you want to upgrade. Check its prerequisites, your free builder and the cost after Porter’s discount. Write down what you still need for bread, wood, stone and iron.",
+      "Open the Court of Justice and check Lord’s Orders, also called Decrees. Check resident Mood and available Contentment. If Productivity Day is already active, skip straight to Rush Job.",
+      "When available, use Productivity Day first. It boosts worksite output by 100% for 24 hours. Then use Rush Job for an immediate grant based on five days of production. The community recommends this order because the grant is immediate. The amount depends on your city.",
+      "Check resident Mood again and use Festivities if needed. Reopen the upgrade screen and use only enough resource boxes to cover the remaining shortfall."
+     ],
+     "These orders target city worksites. Plan gathering marches separately. Do not spend a scarce order just to leave exposed resources sitting overnight."
+    ]
+   },
+   {
+    "heading": "Start the construction timer last",
+    "body": [
+     [
+      "Check that your builder, resources and prerequisites are ready. If two builders are free, line up both upgrades before starting any short boost.",
+      "Activate any available construction bonus you intend to use. Check your timer, then activate Double Time. Compare the displayed duration before you commit.",
+      "Start the long upgrade while Double Time is active. If the effect is still active, check the second build’s preview before starting it too. Request alliance help before spending speedups."
+     ],
+     "The community calculators apply a 20% duration reduction after construction speed to builds started during Double Time. Activating it after the job starts is too late. It does not reduce the resource bill."
+    ]
+   },
+   {
+    "heading": "What 20% saves",
+    "body": [
+     "If an upgrade already shows 10 days after your normal bonuses, Double Time brings it to 8 days. That saves 48 hours. A 5-hour upgrade saves just 1 hour. If both jobs are waiting for one builder, use the order on the longer one.",
+     "Short 2 million iron? If Rush Job covers 1.4 million of that shortfall, you only need 600,000 from boxes or a march. Those numbers are an example. Use the actual result in your city."
+    ]
+   }
+  ],
+  "sources": [
+   "decrees",
+   "tc2",
+   "buildTime",
+   "hlevels19"
+  ],
+  "related": [
+   "tc30",
+   "porter",
+   "boosts",
+   "resources",
+   "gathering",
+   "research"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"

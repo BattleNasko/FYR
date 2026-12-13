@@ -590,5 +590,25 @@
  "feastGuide": [
   "Lordrush Thanksgiving Festival Guide • Recipes and Rewards",
   "https://lordrushmastery.com/guides/lordrush-thanksgiving-festival-guide"
+ ],
+ "decrees": [
+  "Lordrush.gg • Worksite resources and decree order",
+  "https://lordrush.gg/guides/lordrush-decree-free-resources-guide"
+ ],
+ "buildTime": [
+  "Lordrush.gg • Building duration and cost calculator",
+  "https://lordrush.gg/calculators/buildings"
+ ],
+ "zoneGuide": [
+  "Lordrush.gg • Trial zones and troop ratios",
+  "https://lordrush.gg/guides/lordrush-mystic-trial-guide"
+ ],
+ "trialStats": [
+  "Mobalyst • Realm Trial zones and active bonuses",
+  "https://mobalyst.com/lord-rush/guides/mystic-trial-guide"
+ ],
+ "dailyRoutine": [
+  "Lord Rush Mastery • Daily routine and gathering",
+  "https://lordrushmastery.com/guides/lordrush-daily-routine-guide"
  ]
 }
