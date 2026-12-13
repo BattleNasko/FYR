@@ -527,6 +527,12 @@
     "body": [
      "The official FAQ allows Expedition skills to activate even without that hero’s troop type. A bonus explicitly limited to one unit still needs a relevant beneficiary. Do not copy a troop split solely to switch on a hero."
     ]
+   },
+   {
+    "heading": "Find the right captain faster",
+    "body": [
+     "If several calls appear at once, star the officer’s rally in Alliance Wars. The game places future calls from that player near the top. Read the objective and march timer each time. The star helps you find the call. You still need to choose the right lead hero for your job."
+    ]
    }
   ],
   "sources": [
@@ -751,7 +757,7 @@
     "body": [
      [
       "Check alliance mail for battle windows. Compare your shield end time with your actual return, including a delay.",
-      "Bring exposed tile marches home during war. A city shield does not protect troops on a resource tile.",
+      "Recall ordinary tile marches during war. Your city shield cannot cover them. If FYR has placed a Secured Alliance Gathering Node, the developer allows one protected gathering squad there per member.",
       "Heal severe injuries and check your wall heroes. Review automatic rally settings so your defenders stay available.",
       "Keep unopened boxes in the backpack. Commit exposed resources to a planned upgrade if the cost makes sense.",
       "Start long construction, research and training queues. Confirm the shield icon last, after all march decisions."
@@ -777,7 +783,8 @@
    "defense",
    "resources",
    "teleport",
-   "infirmary"
+   "infirmary",
+   "gathering"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
@@ -1566,6 +1573,12 @@
     "body": [
      "Check for a scoring window, compare the next mastery threshold and apply scarce hammers to your main march first. A regular joiner gets immediate value from a useful first skill and troop quality. Gear alone cannot change that first skill."
     ]
+   },
+   {
+    "heading": "Before exchanging spare materials",
+    "body": [
+     "Check the Gear screen for the Lord Gear and Lord Charm material exchange. It opens with empire progression. We have no confirmed Empire 79 date. Write down what the next upgrade on your main troop class consumes, reserve it, then check the trade preview for the surplus. Skip a trade if it delays that upgrade."
+    ]
    }
   ],
   "sources": [
@@ -1574,7 +1587,8 @@
    "help24",
    "help25",
    "ratio237",
-   "fgear"
+   "fgear",
+   "patch"
   ],
   "related": [
    "gen2",
@@ -1774,6 +1788,13 @@
     "body": [
      "Morning with three queues. Send two short trips for the biggest shortages and keep one for Intel or rallies. After the alliance event, use the spare march for iron or stone if your next gate needs it. At night, choose tiles that match your absence only when the map is safe.",
      "Before a gathering event, read whether points are paid on return. Test one small trip after opening. Only time long returns around reset if that rule is confirmed. During a kill event, bring exposed marches home."
+    ]
+   },
+   {
+    "heading": "When the secured node opens",
+    "body": [
+     "Once the Secured Alliance Gathering Node has unlocked and FYR has placed it, each member may send one squad to gather there without being attacked. For a long absence, use that slot for a resource you need. Check the name on the destination before sending.",
+     "Ordinary tiles inside our territory do not earn this guarantee. A mine that supplies the alliance is a different building. Keep checking exposed marches during war. Empire 79 has no confirmed date here for the secured node."
     ]
    }
   ],
@@ -2058,7 +2079,8 @@
    "gen2",
    "roulette",
    "hall-lords",
-   "resources"
+   "resources",
+   "thanksgiving"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"

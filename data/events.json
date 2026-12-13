@@ -166,6 +166,12 @@
      "For the hit, try 50 / 20 / 30 and a developed attack lead with Jack, using Rita or Hyeri as joiners. For a hold, test 60 / 20 / 20 with Hera, Isabelle or Mortis, and Porter. Choose Bane first when asked for mitigation. Ratios are starting points.",
      "Castle casualties use the infirmary until full. Recheck beds after turret hits and rallies. Ask for relief before recalling the defense anchor. Check turret reports separately. No free healing allowance is assumed. Avoid unrelated city attacks which can cause direct deaths."
     ]
+   },
+   {
+    "heading": "Use directions in alliance chat",
+    "body": [
+     "Follow the North, South, East and West labels on the turrets. A useful call gives the direction, the job, the requested first hero and the arrival deadline. For example, “North turret • reinforce with Bane first • arrive before the next rally.” Check that it is still our objective before sending."
+    ]
    }
   ],
   "sources": [
@@ -1311,7 +1317,49 @@
    "help119"
   ],
   "related": [
-   "alliance"
+   "alliance",
+   "thanksgiving"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ {
+  "id": "thanksgiving",
+  "title": "Thanksgiving Feast and Feast Preparations",
+  "category": "Events",
+  "keywords": "seasonal thanksgiving festival dining table visits cooking autumn atrium",
+  "summary": "During the documented Thanksgiving event, each member could dine once at each of their alliance’s tables. Check the event title and timer before using these rules for a new season.",
+  "sections": [
+   {
+    "heading": "Get credit for your cooking",
+    "body": [
+     "The community guide for this edition reports that cooking a dish puts it in your inventory. Submit it in Feast Preparations to score. Check the daily specials before using your last ingredients. Watch the points counter on the first submission.",
+     "Start free time-limited tasks early, cook the specials you can finish and send requested spare ingredients to allies. Check what is still in inventory before the preparation timer expires. Skip paid tasks if the next reachable reward is already covered."
+    ]
+   },
+   {
+    "heading": "Plan the alliance feast",
+    "body": [
+     "Stay in the qualifying alliance through the event. The developer warns that switching alliances cancels eligibility. An R4 or the alliance leader needs to place the venue inside alliance territory. Confirm eligibility in the live ranking panel and post the gathering time in alliance chat.",
+     "For the one-hour feast, arrive early. Look for your own alliance’s tables, eat once at each and look again for newly placed tables. Higher-quality tables are worth checking first because individual tables can disappear before the feast ends."
+    ]
+   },
+   {
+    "heading": "Do I need a free march?",
+    "body": [
+     "The official help page says dining leaves your normal march queues free. You can keep gathering. Dining needs no combat lineup or healing budget. Collect your rewards and check your mail. This seasonal reference does not confirm the rules for an event labelled Autumn Feast."
+    ]
+   }
+  ],
+  "sources": [
+   "feastTable",
+   "feastHost",
+   "feastGuide"
+  ],
+  "related": [
+   "calendar",
+   "alliance",
+   "halloween"
   ],
   "published": "2026-12-13",
   "updated": "2026-12-13"
