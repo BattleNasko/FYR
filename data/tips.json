@@ -472,5 +472,16 @@
    "help1075",
    "tech"
   ]
+ },
+ {
+  "date": "2027-01-25",
+  "title": "Does Mortis need Lancers?",
+  "body": "Setting up your own march with Mortis? Her Noble Path boosts Attack and Defense for all squads, even if you send zero Lancers. Keep the troop mix that suits the fight. You don’t need to swap out Infantry or Archers just to activate her skill.",
+  "guide": "mortis",
+  "sources": [
+   "help5",
+   "hallM",
+   "genJJ"
+  ]
  }
 ]
