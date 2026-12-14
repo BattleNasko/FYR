@@ -47,6 +47,29 @@
  ],
  "quickTips": [
   {
+   "id": "quick-jack-hera",
+   "title": "Jack & Hera • upgrade only the top two?",
+   "body": "No. On the left (Conquest/Arena), try Jack’s Tidal Rush for crowd control and Hera’s Agony Rush for self-healing.\nOn the right (Expedition), rally leaders use all 3 skills per hero. Hera’s Charisma (2nd) boosts squad Attack. Jack’s Wild Card (1st) and Dynamo (3rd) can add damage. When joining, only your first hero’s first Expedition skill is eligible.\nFor gear, focus on Hera’s gloves and chest for Health and Jack’s helmet and boots for Lethality.",
+   "guide": "gen2",
+   "date": "2026-12-14",
+   "sources": [
+    "help5",
+    "gen2",
+    "roster55",
+    "roster57",
+    "ratio23",
+    "ratio237"
+   ],
+   "keywords": "Jack Hera upper left upper right upgrade first top two skills skill manuals books hero gear equipment Gen 2 expedition conquest rally leader joiner gloves chestplate helmet boots",
+   "topic": "growth",
+   "also": [
+    "jack",
+    "hera",
+    "gear",
+    "rallies"
+   ]
+  },
+  {
    "id": "quick-trial",
    "title": "Realm Trial Formations",
    "body": "FYR starting splits • Infantry / Lancers / Archers\nColiseum 50% 20% 30%\nForest of Life 50% 15% 35%\nCrystal Cave 60% 20% 20%\nKnowledge Nexus 50% 20% 30%\nMolten Fort 60% 15% 25%\nRadiant Spire 50% 15% 35%\nTry one change at a time and compare reports.",
