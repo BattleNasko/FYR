@@ -483,5 +483,17 @@
    "hallM",
    "genJJ"
   ]
+ },
+ {
+  "date": "2027-01-26",
+  "title": "Will upgrading Jack’s helmet earn points?",
+  "body": "If an event rewards Forgehammer use, save your hammers until that stage opens. Feeding spare gear to Jack’s helmet gives Enhancement XP and won’t count for that task. At TC20+, open Mastery Forging on a Mythic piece. Check how many points the next level will earn before you spend.",
+  "guide": "gear",
+  "sources": [
+   "help4",
+   "ratio237",
+   "encyc27",
+   "gen2"
+  ]
  }
 ]
